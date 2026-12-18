@@ -198,6 +198,11 @@ Príklad: Z osvedčenia nie je zrejmé, či má odsúdený na Slovensku obvyklý
 >
 > (4) Výkon rozhodnutia možno súčasne odovzdať len do jedného členského štátu.
 
+**Judikatúra (z miestnych zdrojov) — § 6**
+
+- <a name="jud-sk-126861"></a>*NS SR* [1Urto/1/2020](https://www.nsud.sk/data/att/c3a/514197.e3d7d4.pdf#page=3) — 2020-04-15, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-1Urto-1-2020.md)
+  > „Najvyšší súd zdôrazňuje, že v predmetnom prípade sa súhlas odsúdeného na odovzdanie výkonu rozhodnutia do vykonávajúceho členského štátu - Slovenskej republiky nevyžaduje [viď čl. 6 bod 2 Rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008; a tiež § 6 ods. 3 písm. a) zákona č. 549/2011 Z. z.].“
+
 Ustanovenie otvára druhú časť zákona, ktorá upravuje postup, keď Slovenská republika vystupuje ako štát pôvodu a jej súd zvažuje odovzdanie výkonu svojho rozhodnutia do iného členského štátu. Odsek 1 vymedzuje predpoklady odovzdania: odsúdený sa musí nachádzať na území Slovenskej republiky alebo vykonávajúceho členského štátu a zároveň musí byť splnená jedna z alternatív v písmenách a) až c). Tie zrkadlovo zodpovedajú podmienkam podľa § 4 ods. 1 – odsúdený je štátnym občanom vykonávajúceho štátu s obvyklým pobytom v ňom [písm. a)], je jeho občanom bez obvyklého pobytu, ale má byť po prepustení na základe právoplatného súdneho alebo správneho rozhodnutia vyhostený práve do tohto štátu [písm. b)], alebo príslušný orgán vykonávajúceho štátu s prevzatím súhlasí [písm. c)].
 
 Odsek 2 vyjadruje fakultatívnu povahu odovzdania. Súd, ktorý rozhodnutie vydal, „môže“ výkon odovzdať, a to z dôvodu vhodnosti a účelnosti z hľadiska úspešného začlenenia odsúdeného do spoločnosti alebo úspešnosti jeho liečby. Druhé kritérium sa uplatní najmä pri ochrannom liečení formou ústavného liečenia, ktoré § 3 písm. b) zaraďuje medzi trestné sankcie spojené s odňatím slobody. Podnet môže vzísť aj od odsúdeného alebo od príslušného orgánu vykonávajúceho štátu, súd však takým návrhom nie je viazaný. Odsúdený teda nemá nárok na odovzdanie výkonu.
