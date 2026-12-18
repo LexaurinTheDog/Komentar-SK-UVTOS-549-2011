@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma:** Zákon prenáša do slovenského práva mechanizmus vzájomného uznávania rozsudkov, ktorými sa ukladajú tresty odňatia slobody alebo opatrenia spojené s pozbavením osobnej slobody. Umožňuje, aby odsúdený vykonal sankciu v tom členskom štáte Európskej únie, kde má najlepšie predpoklady na sociálnu nápravu – spravidla v štáte svojho občianstva a obvyklého pobytu –, a nahrádza v týchto vzťahoch zdĺhavejšie postupy podľa medzinárodných zmlúv o odovzdávaní odsúdených osôb.
 
 ## O tomto komentári
@@ -46,7 +48,7 @@ Komentár je rozdelený do troch kapitol:
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú v znení zdroja. Výklad vychádza zo samotného textu zákona, jeho systematiky, poznámok pod čiarou a z preberaného aktu Európskej únie uvedeného v prílohe č. 3, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú v znení zdroja. Výklad vychádza zo samotného textu zákona, jeho systematiky, poznámok pod čiarou a z preberaného aktu Európskej únie uvedeného v prílohe č. 3, bez využitia komerčných právnych databáz. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
 
 ## Licencia a výhrada
 
