@@ -11,6 +11,8 @@ Komentár obsahuje **37 jednotiek** (§ 1 – § 32 Čl. I, Čl. II – Čl. III
 - **Zdroj znenia:** [Slov-Lex – verzia 20200101](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20200101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2011/549/ZZ_2011_549_20200101.pdf)
 - **Budúce znenia:** Slov-Lex ku dňu stiahnutia neevidoval žiadne budúce znenie.
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 ## Obsah
 
 Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika zákona, členenie komentára a metóda sú podrobne opísané v [00-uvod.md](00-uvod.md).
