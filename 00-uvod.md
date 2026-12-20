@@ -1,5 +1,7 @@
 # Úvod — Komentár k zákonu č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 [Výber z judikatúry NS SR](judikatura/README.md)
 
 > **Téma:** Zákon prenáša do slovenského práva mechanizmus vzájomného uznávania rozsudkov, ktorými sa ukladajú tresty odňatia slobody alebo opatrenia spojené s pozbavením osobnej slobody. Umožňuje, aby odsúdený vykonal sankciu v tom členskom štáte Európskej únie, kde má najlepšie predpoklady na sociálnu nápravu – spravidla v štáte svojho občianstva a obvyklého pobytu –, a nahrádza v týchto vzťahoch zdĺhavejšie postupy podľa medzinárodných zmlúv o odovzdávaní odsúdených osôb.
