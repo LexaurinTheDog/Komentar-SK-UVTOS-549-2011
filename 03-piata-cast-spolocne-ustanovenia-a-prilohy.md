@@ -20,6 +20,11 @@ Odsek 2 upravuje formu zasielania osvedčenia, rozhodnutia a ostatných písomno
 
 Príklad: Krajský súd dostane elektronicky rozhodnutie s osvedčením, na ktorom chýba čitateľná pečiatka a údaje o vydávajúcom súde sú neúplné. Súd požiada justičný orgán štátu pôvodu o zaslanie originálov a do ich doručenia sa doba zabezpečovania podkladov posudzuje podľa § 15 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/4/2019](https://www.nsud.sk/data/att/ec5/521000.b422d7.pdf) — 9. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-4-2019.md)
+  > „K námietke, podľa ktorej súdy o podanej žiadosti nemohli konať, lebo v rozpore s § 518 ods. 1 Tr. por. nebola podaná prostredníctvom MS SR, súd upozorňuje, že v prejednávanej veci nejde o konanie podľa 5. časti III. hlavy Trestného poriadku, ale o konanie podľa zákona č. 549/2011 Z. z.; v tomto konaní podľa § 12 ods. 3 v spojení s § 22 zákona č. 549/2011 Z. z. prebieha komunikácia medzi justičnými orgánmi priamo“
+
 ### § 23 — Preklady
 
 **Znenie predpisu:**
@@ -41,6 +46,11 @@ Odsek 2 upravuje prichádzajúce osvedčenia a žiadosti o vzatie do väzby pod�
 Odsek 3 vylučuje použitie odsekov 1 a 2 voči členským štátom, s ktorými je použitie jazykov upravené na základe vzájomnosti vyhlásenej ministerstvom. Nadväzuje tak na § 2 ods. 2 a umožňuje pružnejšie riešenia na základe vzájomnosti.
 
 Odsek 4 upravuje preklad rozhodnutia. Súd ho zabezpečí len na základe a v rozsahu žiadosti vykonávajúceho štátu, a to iba vtedy, ak tento štát vyhlásením oznámil, že po doručení rozhodnutia s osvedčením môže požadovať preklad rozhodnutia alebo jeho časti, ak informácie z osvedčenia nepovažuje za dostatočné. Preklad ostatných písomností sa nevyžaduje. Pravidlo zdôrazňuje úlohu osvedčenia ako štandardizovaného nosiča všetkých podstatných údajov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/3/2019](https://www.nsud.sk/data/att/405/525449.47fe7e.pdf) — 24. 4. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Urto-3-2019.md)
+  > „Najvyšší súd po preskúmaní veci zastáva názor, že osvedčenie obsahuje všetky zákonné náležitosti (Príloha č. 1 zákona č. 549/2011 Z. z.), je úplné, zodpovedá vydanému rozhodnutiu a bolo doručené v českom štátnom jazyku na základe princípu vzájomnosti v súlade s § 23 ods. 3 zákona č. 549/2011 Z. z. Obsahuje teda všetky skutočnosti potrebné na vydanie uznávacieho rozhodnutia.“
 
 ### § 24 — Odovzdanie odsúdeného
 
@@ -132,6 +142,13 @@ Ustanovenie dopĺňa zásadu priameho styku súdov (§ 22 ods. 1). Ministerstvo 
 
 Ustanovenie upravuje subsidiárne použitie Trestného poriadku. Ak zákon neustanovuje inak, na konanie podľa neho sa použije Trestný poriadok. Zákon teda nie je úplným procesným kódexom; upravuje iba osobitosti konaní o odovzdaní a o uznaní a výkone rozhodnutí. Všetky otázky, ktoré v ňom nie sú upravené – napríklad doručovanie v rámci Slovenska, práva obhajoby, náležitosti rozsudku a uznesenia, priebeh neverejného zasadnutia (§ 15 ods. 1) či konanie o odvolaní a sťažnosti (§ 14 ods. 4, § 15 ods. 5) –, sa riešia podľa Trestného poriadku. Kde zákon obsahuje vlastné pravidlo, má prednosť; typickým príkladom je § 14 ods. 1, podľa ktorého súd pri väzbe nie je viazaný dôvodmi väzby podľa § 71 Trestného poriadku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Urto/3/2021](https://www.nsud.sk/data/att/cb3/501677.ee1224.pdf) — 23. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Urto-3-2021.md)
+  > „Tu je potrebné zdôrazniť, že zák. č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorým sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii je lex specialis ku konaniu podľa Trestného poriadku.“
+  >
+  > „Z povahy veci vyplýva, že ide najmä o tie ustanovenia Trestného poriadku, ktoré obsahovo vo všeobecnosti upravujú konanie o uznaní a výkone cudzieho rozhodnutia, a teda konanie podľa prvého dielu tretej hlavy piatej časti Trestného poriadku - uznanie a výkon cudzieho rozhodnutia - § 515 - 521 Trestného poriadku a samozrejme i ustanovenia o rozsudku (§ 163 a nasl. Trestného poriadku a pod.). Označené konanie je konaním lex specialis ku konaniu podľa šiestej hlavy tretej časti Trestného poriadku - odvolanie a konanie o ňom, ktoré ako podporné subsidiárne dopĺňa konanie špeciálne.“
+
 ### § 30
 
 **Znenie predpisu:**
@@ -147,6 +164,11 @@ Ustanovenie obsahuje transpozičnú klauzulu, podľa ktorej sa týmto zákonom p
 > Ak štát pôvodu požiadal o výkon rozhodnutia pred nadobudnutím účinnosti tohto zákona, postupuje sa podľa doterajších predpisov.
 
 Prechodné ustanovenie k pôvodnému zneniu zákona určuje, že ak štát pôvodu požiadal o výkon rozhodnutia pred nadobudnutím účinnosti zákona, postupuje sa podľa doterajších predpisov. Rozhodujúcim momentom je teda podanie žiadosti štátom pôvodu, nie vydanie rozhodnutia ani jeho doručenie. Zákon nadobudol účinnosť 1. februára 2012 (Čl. III). Žiadosti podané pred týmto dňom sa dokončili podľa predpisov platných v čase ich podania, a to vrátane medzinárodných zmlúv, ktorých použitie vo vzťahu k členským štátom § 2 ods. 1 pre nové konania vylučuje. Vzhľadom na odstup času má ustanovenie dnes už najmä historický význam.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
+  > „Čo sa týka tretieho okruhu odvolacích dôvodov, v súlade s § 31 zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, tu nie je dôležitá okolnosť, kedy bol vydaný napadnutý rozsudok, ale kedy štát pôvodu požiadal o výkon rozhodnutia, čo bolo už za účinnosti predmetného zákona.“
 
 ### § 32 — Prechodné ustanovenie k úpravám účinným od 1. januára 2020
 

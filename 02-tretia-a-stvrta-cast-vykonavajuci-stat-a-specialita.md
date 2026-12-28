@@ -26,6 +26,15 @@ Odsek 3 rieši nesprávne adresované podania. Ak justičný orgán štátu pôv
 
 Príklad: Odsúdený s posledným trvalým pobytom v Prešove vykonáva trest v ústave v obvode Krajského súdu v Trenčíne. Príslušnými sú alternatívne oba krajské súdy; ak justičný orgán štátu pôvodu zašle podklady Krajskému súdu v Košiciach, ten vec postúpi jednému z príslušných súdov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/4/2019](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf) — 8. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-4-2019.md)
+  > „K uvedenému odvolací súd dodáva len to, že citované ustanovenie prednostne rieši príslušnosť krajského súdu, v obvode ktorého má odsúdený trvalé bydlisko. Až keby takého bydliska nebolo, príslušnosť krajského súdu by bola v obvode, kde odsúdený vykonáva trest odňatia slobody.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 ods. 1, ktoré viazalo príslušnosť na obvyklý pobyt odsúdeného; súčasné znenie hovorí o trvalom alebo poslednom trvalom pobyte.
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+  > „Obvyklým pobytom v zmysle § 12 ods. 1 zákona č. 549/2011 Z. z. v znení zákona č. 344/2012 Z. z. sa na účely tohto zákona rozumie v zmysle § 3 písm. g) tohto zákona trvalý pobyt alebo prechodný pobyt; inštitút trvalého pobytu a prechodného pobytu je upravený v zákone č. 253/1998 Z. z. Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 ods. 1 (obvyklý pobyt podľa § 3 písm. g); súčasné znenie viaže príslušnosť na trvalý alebo posledný trvalý pobyt.
+
 ### § 13 — Rozhodnutie o žiadosti o prevzatie výkonu rozhodnutia
 
 **Znenie predpisu:**
@@ -41,6 +50,13 @@ Podľa odseku 1 rozhoduje súd príslušný podľa § 12 ods. 1. Zákon formuluj
 Odsek 2 ukladá súdu pred rozhodnutím vyžiadať si stanovisko ministerstva. Stanovisko nie je pre súd záväzné, ale je obligatórnou súčasťou konania; ministerstvo môže poskytnúť informácie o kapacitách, praxi vo vzťahu k dotknutému štátu či o iných okolnostiach, ktoré súd nemusí poznať (pozri aj § 28).
 
 Príklad: Štátny občan tretieho štátu odsúdený v inom členskom štáte žije od detstva s rodinou na Slovensku a má tu dlhodobé zamestnanie. Súd na žiadosť štátu pôvodu po vyžiadaní stanoviska ministerstva posúdi preukázané väzby a môže vysloviť súhlas s prevzatím, čím sa naplní podmienka podľa § 4 ods. 1 písm. c).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Urto/1/2021](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf) — 14. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Urto-1-2021.md)
+  > „Námietky odsúdeného, že na území Slovenskej republiky nemá žiadne väzby ani sociálne zázemie, nie sú spôsobilé viesť k zmene napadnutého rozhodnutia. Odsúdený je štátnym občanom Slovenskej republiky a má na jej území obvyklý pobyt, za ktorý sa považuje trvalý pobyt, ak tento nebol odhlásený, a to aj v prípade, ak sa odsúdený v mieste pobytu už reálne nezdržiava, má evidenčný charakter. Sociálne väzby vo vykonávacom štáte je súd povinný skúmať len v prípade, ak je odsúdenou osoba, ktorá nie je štátnym občanom vykonávajúceho štátu a zdržiava sa na území vykonávajúceho štátu“
+- *NS SR* [2Urto/9/2018](https://www.nsud.sk/data/att/590/532518.a72b77.pdf) — 18. 12. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2018.md)
+  > „Pokiaľ odsúdený v podanom odvolaní namieta, že krajský súd nepostupoval v zmysle § 13 ods. 1 zákona č. 549/2011 Z.z., k tomu je potrebné uviesť, že v zmysle tohto ustanovenia postupuje súd len vtedy, ak rozhoduje o žiadosti príslušného orgánu členského štátu o udelenie súhlasu s prevzatím rozhodnutia na jeho uznanie a výkon do Slovenskej republiky podľa § 4 ods. 1 písm. c) tohto zákona, teda v prípade, že odsúdený sa zdržiava na území Slovenskej republiky alebo na území členského štátu a súd na základe postupu podľa § 13 vysloví súhlas s prevzatím rozhodnutia na jeho uznanie a výkon v Slovenskej republike na základe žiadosti príslušného orgánu členského štátu.“
 
 ### § 14 — Väzba
 
@@ -66,6 +82,11 @@ Odsek 4 pripúšťa proti rozhodnutiu o vzatí do väzby podľa odsekov 1 a 2 s�
 
 Príklad: Justičný orgán štátu pôvodu požiada o vzatie do väzby osoby zdržiavajúcej sa na Slovensku, ktorej odsúdenie chce odovzdať. Súd osobu vezme do väzby 1. marca; ak mu rozhodnutie a osvedčenie nebudú doručené do 18 dní od obmedzenia osobnej slobody, musí rozhodnúť o jej prepustení a môže jej uložiť napríklad povinnosť zdržiavať sa v mieste bydliska.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urtos/4/2015](https://www.nsud.sk/data/att/73d/609209.730a67.pdf) — 23. 11. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urtos-4-2015.md)
+  > „Najvyšší súd poznamenáva, že súd samostatne posudzuje otázky svojej príslušnosti. Ak dôjde k záveru, že nie je príslušný na prejednanie veci, neskúma už ďalej, či neprichádza do úvahy iné rozhodnutie. Nepríslušný súd sa len obmedzí na rozhodnutie o postúpení veci. Správne preto postupoval Krajský súd v Trenčíne, keď bez rozhodnutia o väzbe odsúdeného podľa § 14 zák. č. 549/2011 Z.z. postúpil vec na ďalšie konanie Krajskému súdu v Žiline.“
+
 ### § 15 — Rozhodnutie súdu
 
 **Znenie predpisu:**
@@ -89,6 +110,11 @@ Odsek 2 stanovuje 90-dňovú lehotu od doručenia osvedčenia a rozhodnutia. Do 
 Odsek 4 určuje okruh adresátov: rozhodnutie sa doručuje odsúdenému, prokurátorovi a obhajcovi, ak bol obhajca zvolený. Odsek 5 pripúšťa odvolanie, ktoré môže podať odsúdený alebo prokurátor, s odkladným účinkom. Odvolaním však nemožno napadnúť dôvody, pre ktoré bolo rozhodnutie vydané v inom členskom štáte. Ide o vyjadrenie zásady vzájomného uznávania: slovenské súdy nepreskúmavajú vec samu, teda vinu ani skutkové a právne závery súdu štátu pôvodu. Odvolanie môže smerovať len proti posúdeniu podmienok uznania, dôvodov odmietnutia alebo úprave sankcie podľa § 17. Pre preskúmanie rozhodnutia v štáte pôvodu sú príslušné súdy tohto štátu; zrkadlovo to pre slovenské rozhodnutia vyjadruje § 27.
 
 Príklad: Odsúdený v odvolaní namieta, že ho súd štátu pôvodu odsúdil na základe nesprávne hodnotených dôkazov. Takáto námietka je neprípustná; odvolací súd by sa však zaoberal námietkou, že súd prvého stupňa pri úprave trestu podľa § 17 ods. 3 nesprávne určil jeho dĺžku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/2/2016](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf) — 27. 4. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-2-2016.md)
+  > „Podľa § 15 ods. 5 zákona č. 549/2011 Z.z. proti rozsudku o uznaní cudzieho rozhodnutia je prípustné odvolanie, ktoré môže podať odsúdený alebo prokurátor a v zmysle § 518 ods. 4 Tr. por. aj minister spravodlivosti.“
 
 ### § 16 — Dôvody odmietnutia
 
@@ -150,6 +176,11 @@ Odsek 3 ukladá súdu pred odmietnutím z dôvodov podľa odseku 1 písm. a), f)
 
 Príklad: Z osvedčenia vyplýva, že odsúdený sa konania v štáte pôvodu nezúčastnil, ale nie je v ňom uvedená žiadna z výnimiek podľa písmena j). Súd ešte pred odmietnutím požiada justičný orgán štátu pôvodu o stanovisko; ak ten doplní, že odsúdeného obhajoval ním splnomocnený obhajca, dôvod odmietnutia odpadne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Urto/5/2021](https://www.nsud.sk/data/att/d50/501825.6699d3.pdf) — 16. 6. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Urto-5-2021.md)
+  > „Na dôvažok dodáva, že ustanovenie § 16 ods. 1, ods. 2 zákona č. 549/2011 Z. z. striktne vymedzuje dôvody odmietnutia uznania a výkonu cudzozemského rozhodnutia, a v prípade, ak súd takéto dôvody nezistí, rozhodne o uznaní a súčasne aj o tom, že sa rozhodnutie vykoná (§ 17 ods. 1 zákona č. 549/2011 Z. z.). Z ustanovení zákonnej normy vyplýva, že prvostupňový súd, v prípade štátneho občana Slovenskej republiky, odsúdeného na trest odňatia slobody v niektorom z členských štátov Európskej únie, za predpokladu splnenia zákonných podmienok, nemôže konať inak, než cudzie rozhodnutie uznať. V rámci uznávacieho konania odsudzujúce rozhodnutie iného členského štátu Európskej únie teda nie je možné preskúmavať zo žiadnych iných hľadísk.“
+
 #### Uznanie a výkon
 
 ### § 17
@@ -174,6 +205,13 @@ Odsek 4 formuluje zákaz reformationis in peius vo vzťahu k sankcii: súd nesmi
 
 Príklad: Súd štátu pôvodu uložil trest odňatia slobody v trvaní, ktoré prevyšuje najvyššiu hranicu, akú slovenský právny poriadok pre rovnaký trestný čin pripúšťa. Slovenský súd v rozsudku o uznaní a výkone trest skráti na túto najvyššiu hranicu; kratší trest nemôže určiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/7/2020](https://www.nsud.sk/data/att/3a2/509077.09a3db.pdf) — 25. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-7-2020.md)
+  > „Prevzatie výroku o treste rozhodnutia súdu cudzieho štátu súdmi Slovenskej republiky doplnené o výrok o zaradení odsúdeného na výkon trestu odňatia slobody do ústavu s príslušným stupňom stráženia však podľa kritérií na prevzatie a výkon rozhodnutia uvedených v § 17 zákona č. 549/2011 Z. z. musí zabezpečovať, aby v čo najväčšej miere zodpovedala pôvodne uloženej trestnej sankcii a zároveň, aby uložená trestná sankcia nielen nezhoršila postavenie odsúdeného.“
+  >
+  > „Ak z rozhodnutia súdu štátu pôvodu nevyplýva, že by ako kritérium pre uloženie trestu odňatia slobody odsúdenému (v danom prípade spôsobu jeho výkonu), bolo vzaté do úvahy jeho predchádzajúce odsúdenie, nemôže to mať odraz ani vo výroku rozhodnutia konajúceho súdu Slovenskej republiky o zaradení odsúdeného na výkon trestu odňatia slobody, pretože by sa tým menili v neprospech odsúdeného kritéria, ktoré použil súd štátu pôvodu pri svojom rozhodovaní o treste“
+
 ### § 18
 
 **Znenie predpisu:**
@@ -196,6 +234,13 @@ Odsek 3 upravuje obligatórne nevykonanie rozhodnutia: súd rozhodnutie nevykon�
 
 Príklad: Odsúdený strávil v štáte pôvodu osem mesiacov vo výkone trestu a na Slovensku po doručení osvedčenia ďalší mesiac vo väzbe podľa § 14; prevoz trval dva dni. Súd všetky tieto doby započíta do trestu, ktorý zostáva vykonať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urtos/6/2017](https://www.nsud.sk/data/att/1ab/556109.5235dc.pdf) — 11. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urtos-6-2017.md)
+  > „Ak došlo k uznaniu rozhodnutia súdu iného štátu, či už podľa Trestného poriadku alebo podľa zákona č. 549/2011 Z. z., podmienky pre podmienečné prepustenie sa vždy posudzujú podľa Trestného zákona Slovenskej republiky, nie podľa práva štátu, ktorého rozhodnutie sa po jeho uznaní vykonáva. Z tohto dôvodu nie je relevantné, v ktorom momente by odsúdený v Rakúsku splnil formálnu podmienku pre podmienečné prepustenie. Formulovaný záver pritom nijako nepopiera zásadu zákazu zhoršenia postavenia odsúdeného (bližšie viď uznesenie najvyššieho súdu zo 7. apríla 2016, sp. zn. 5 Urtost 2/2016 zverejnené v Zbierke stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 5/2017).“
+- *NS SR* [5Urto/8/2014](https://www.nsud.sk/data/att/d5a/662936.cc1d0d.pdf) — 27. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-8-2014.md)
+  > „Ak by sa teda na základe predpokladaných skutočností uvedených vo vyššie citovanom ustanovení, až po uznaní rozhodnutia štátu pôvodu na území Slovenskej republiky stalo také rozhodnutie nevykonateľným, potom by prichádzal do úvahy postup podľa citovaného § 18 ods. 3 uvedeného zákona.“
+
 ### § 19 — Späťvzatie osvedčenia zo strany štátu pôvodu
 
 **Znenie predpisu:**
@@ -211,6 +256,11 @@ Odsek 1 rieši späťvzatie pred prijatím rozhodnutia o uznaní a výkone: súd
 Odsek 2 upravuje späťvzatie po prijatí rozhodnutia o uznaní a výkone. Súd bezodkladne prijme opatrenia smerujúce k upusteniu od výkonu uznaného rozhodnutia. Zákon však stanovuje hranicu: na späťvzatie doručené súdu po začiatku výkonu uznaného rozhodnutia súd neprihliada. Od začiatku výkonu je teda výkon na Slovensku nezvratný a štát pôvodu ho už nemôže jednostranne zastaviť; zodpovedá to § 10 ods. 1 v opačnom smere. Pre prax je preto dôležité presne zaznamenať okamih začatia výkonu a okamih doručenia späťvzatia.
 
 Príklad: Rozsudok o uznaní a výkone nadobudne právoplatnosť, odsúdený však ešte nenastúpil výkon trestu. Ak v tomto čase príde späťvzatie osvedčenia, súd zabezpečí, aby sa výkon nezačal; ak by späťvzatie prišlo deň po nástupe do výkonu, súd by naň neprihliadal.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/2/2015](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf) — 24. 6. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Urto-2-2015.md)
+  > „Osvedčenie bolo späťvzaté orgánom štátu pôvodu pred právoplatným rozhodnutím o uznaní a výkone … preto najvyšší súd postupom podľa § 518 ods. 4 Trestného poriadku zrušil rozsudok krajského súdu a následne postupom podľa § 19 ods. 1 zákona č. 549/2011 Z.z. zobral na vedomie späťvzatie osvedčenia justičným orgánom štátu pôvodu.“
 
 ### § 20 — Informačná povinnosť
 
@@ -289,3 +339,11 @@ Výnimka podľa písmena e) má značný praktický dosah: kto s odovzdaním vý
 Odsek 3 odkazuje na primerané použitie osobitného predpisu – podľa poznámky pod čiarou § 31 až 35 zákona č. 154/2010 Z. z. o európskom zatýkacom rozkaze – a to v troch situáciách: pri vyhlásení osoby o vzdaní sa zásady špeciality, pri získavaní súhlasu justičného orgánu štátu pôvodu a pri konaní o žiadosti iného členského štátu, ktorému Slovensko osobu odovzdalo podľa tohto zákona, o súhlas so stíhaním alebo výkonom trestu pre iný skorší trestný čin.
 
 Príklad: Osoba odovzdaná na Slovensko na výkon trestu za lúpež je po prepustení podozrivá z podvodu spáchaného pred odovzdaním. Ak sa na Slovensku zdržiava dlhšie ako 45 dní, hoci mohla odísť, zásada špeciality stíhaniu nebráni; inak by bolo potrebné získať súhlas štátu pôvodu podľa odseku 2 písm. g).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/6/2017](https://www.nsud.sk/data/att/b50/648966.22dc62.pdf) — 28. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-6-2017.md)
+  > „Pre odstránenie akýchkoľvek pochybností najvyšší súd dopĺňa, že z právnej úpravy jednoznačne vyplýva, že na získanie súhlasu je príslušný ten súd, ktorý by bol v dotknutej veci príslušný na vydanie európskeho zatýkacieho rozkazu (v danom prípade Okresný súd Trenčín) a nie súd, ktorý je príslušný na rozhodnutie o uznaní a výkone cudzích rozhodnutí (krajský súd a v odvolacom konaní najvyšší súd). Pokiaľ sú v právnej vete schválenej (k rozhodnutiu R 15/2016) na zasadnutí trestnoprávneho kolégia najvyššieho súdu z 8. decembra 2015 uvedené oba súdy, ide o zrejmú nesprávnosť.“
+  *Poznámka:* Ide o súhlas štátu pôvodu s ďalším trestným stíhaním odovzdanej osoby (§ 21 ods. 2 písm. g).
+- *NS SR* [4Tdo/79/2015](https://www.nsud.sk/data/att/c93/605702.048764.pdf) — 2. 2. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Tdo-79-2015.md)
+  > „Keďže rozhodnutie, ktorým bol obvinený … odsúdený za trestný čin spáchaný pred vydaním do Slovenskej republiky nadobudlo právoplatnosť, dodatočný súhlas vydávajúceho štátu (Rakúskej republiky) už nie je možné získať. Za týchto okolností je zrejmé, že trestné stíhanie obvineného … za uvedený trestný čin bolo neprípustné a malo byť zastavené z dôvodu obsiahnutom v ustanovení § 9 ods. 1 písm. b/ Tr. por.“

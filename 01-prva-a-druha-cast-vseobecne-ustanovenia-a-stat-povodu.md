@@ -48,6 +48,11 @@ Dôležitá je úvodná výhrada „bez vplyvu na ich použitie vo vzťahoch med
 
 Odsek 2 pripúšťa použitie bilaterálnej alebo inej zmluvy medzi Slovenskou republikou a členským štátom, ktorá upravuje odovzdanie výkonu trestnej sankcie spojenej s odňatím slobody, avšak len v rozsahu, v ktorom zjednodušuje alebo uľahčuje postup podľa zákona. Zmluva teda môže pôsobiť ako doplnok, nie ako obmedzenie – ustanovenie zmluvy, ktoré by postup sťažovalo (napríklad dodatočnou podmienkou súhlasu), sa neuplatní. Osobitne je upravená otázka jazykov pri vzájomnom styku orgánov: tu sa postupuje na základe vzájomnosti vyhlásenej Ministerstvom spravodlivosti Slovenskej republiky. Ustanovenie zároveň zavádza legislatívnu skratku „ministerstvo“, ktorá sa používa v celom zákone. Na vyhlásenú vzájomnosť v jazykovej otázke nadväzuje § 23 ods. 3, podľa ktorého sa v takom prípade neuplatnia všeobecné jazykové pravidlá podľa § 23 ods. 1 a 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Urto/7/2019](https://www.nsud.sk/data/att/fd8/639116.07d946.pdf) — 4. 3. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-7-2019.md)
+  > „Nesúhlas odsúdeného s odovzdaním výkonu rozhodnutia štátu pôvodu nepožíva žiadne opodstatnenie, keďže so zreteľom na ustanovenie § 16 ods. 1 písm. g), § 2 zákona č. 549/2011 Z. z. a čl. 6 bodu 2 písm. a) Rámcového rozhodnutia Rady 2008/909/SVV sa takýto súhlas odsúdenej osoby nevyžaduje, ak sa rozsudok spolu s osvedčením postupuje členskému štátu, ktorého štátnu príslušnosť má odsúdená osoba a v ktorom žije.“
+
 ### § 3 — Vymedzenie základných pojmov
 
 **Znenie predpisu:**
@@ -73,6 +78,13 @@ Písmeno a) definuje „rozhodnutie“ ako právoplatné odsudzujúce rozhodnuti
 Písmeno b) vymedzuje „trestnú sankciu spojenú s odňatím slobody“ výpočtom troch foriem: trest odňatia slobody, detencia a ochranné liečenie formou ústavného liečenia. Definícia tým pokrýva nielen tresty, ale aj ochranné opatrenia, ktoré sú spojené s pobytom v ústave. Naopak, ochranné liečenie vykonávané ambulantne alebo iné sankcie bez pozbavenia slobody do pôsobnosti zákona nepatria. S touto šírkou súvisí aj osobitná úprava v § 16 ods. 1 písm. l) a § 17 ods. 2 pre opatrenia psychiatrickej alebo zdravotnej povahy.
 
 Písmená c) a d) definujú „štát pôvodu“ a „vykonávajúci štát“ funkčne – podľa toho, kde bolo rozhodnutie vydané a kde sa má vykonať. Písmená e) a f) vymedzujú „justičný orgán štátu pôvodu“ a „vykonávajúci justičný orgán“ výlučne ako súdy; zákon teda predpokladá, že o odovzdaní aj o uznaní rozhodujú súdy, nie prokuratúra či ministerstvo. Ministerstvo plní podľa zákona len informačné, koordinačné a súčinnostné úlohy (napr. § 8 ods. 1, § 13 ods. 2, § 28).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/8/2017](https://www.nsud.sk/data/att/cdc/646600.09f3b5.pdf) — 13. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Urto-8-2017.md)
+  > „Trest vyhostenia a ani trest prepadnutia veci uložené cudzím súdom nemožno, postupom podľa zákona č. 549/2011 Z. z., uznať v Slovenskej republike, pretože nejde o trestné sankcie spojené s odňatím slobody (viď vyššie).“
+- *NS SR* [5Urto/4/2017](https://www.nsud.sk/data/att/130/573396.521a16.pdf) — 25. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-4-2017.md)
+  > „Inými slovami, pri rozhodovaní o uznaní a výkone rozhodnutia je treba prihliadať aj na ďalšie prípadne vydané rozhodnutia, ktoré majú vplyv na pôvodne uloženú trestnú sankciu. Ak teda druhá veta § 517 ods. 1 Tr. por. v spojení s § 29 zákona č. 549/2011 Z. z. (vo vzťahu k dĺžke a druhu sankcie viď § 17 ods. 4 zákona č. 549/2011 Z. z.) zakotvuje zásadu, podľa ktorej slovenský súd nesmie uložiť trest prísnejší, ako bol trest uložený v cudzom rozhodnutí … potom je toto ustanovenie potrebné vykladať v kontexte všetkých ďalších cudzích rozhodnutí, ktoré na takto uložený trest - vrátane spôsobu jeho výkonu, mali vplyv“
 
 #### Rozsah pôsobnosti
 
@@ -162,6 +174,13 @@ Odsek 4 spresňuje, že na priradenie trestného činu ku kategórii sa nevyžad
 
 Príklad: Súd iného členského štátu odsúdi slovenského občana s obvyklým pobytom v Žiline pre obchodovanie s omamnými látkami, za ktoré možno podľa práva štátu pôvodu uložiť trest až desať rokov, a v osvedčení označí kategóriu podľa písmena e). Slovenský súd neskúma obojstrannú trestnosť; postačí, že je splnená podmienka podľa odseku 1 písm. a).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Urto/2/2018](https://www.nsud.sk/data/att/c64/685307.2844fe.pdf) — 14. 3. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urto-2-2018.md)
+  > „V žiadnom prípade a to ani s ohľadom na znenie § 4 ods. 4 zákona č. 549/2011 Z. z., na ktoré poukázal vo vyjadrení k odvolaniu prokurátor, nie je možné do kategórie „organizovaná alebo ozbrojená lúpež“ zaradiť trestný čin krádeže, pretože to je už za hranicou tolerujúcou iné pomenovanie trestného činu alebo iné znaky toho istého - v zmysle § 4 ods. 3 písm. r) zákona č. 549/2011 Z. z.“
+- *NS SR* [4Urto/6/2019](https://www.nsud.sk/data/att/5d9/521665.54ae69.pdf) — 13. 8. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-6-2019.md)
+  > „V súvislosti s odvolacou argumentáciou, v ktorej odvolateľ poukazoval na rodinné a sociálne väzby v Českej republike, z ktorého dôvodu mal byť vylúčený dôvod uznania rozhodnutia podľa § 4 ods. 1 písm. a) zák. č. 549/2011 Z. z. odvolací súd upriamuje pozornosť na skutočnosť, že odsúdenému bol cudzozemským rozsudkom podľa § 80 ods. 1, ods. 2 Trestného poriadku ČR uložený aj trest vyhostenia v trvaní osem rokov. Vzhľadom na uložený trest vyhostenia je naplnený dôvod na uznanie a výkon cudzieho rozhodnutia podľa § 4 ods. 1 písm. b) zákona č. 549/2011 Z. z.“
+
 ### § 5
 
 **Znenie predpisu:**
@@ -198,11 +217,6 @@ Príklad: Z osvedčenia nie je zrejmé, či má odsúdený na Slovensku obvyklý
 >
 > (4) Výkon rozhodnutia možno súčasne odovzdať len do jedného členského štátu.
 
-**Judikatúra (z miestnych zdrojov) — § 6**
-
-- <a name="jud-sk-126861"></a>*NS SR* [1Urto/1/2020](https://www.nsud.sk/data/att/c3a/514197.e3d7d4.pdf#page=3) — 2020-04-15, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-1Urto-1-2020.md)
-  > „Najvyšší súd zdôrazňuje, že v predmetnom prípade sa súhlas odsúdeného na odovzdanie výkonu rozhodnutia do vykonávajúceho členského štátu - Slovenskej republiky nevyžaduje [viď čl. 6 bod 2 Rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008; a tiež § 6 ods. 3 písm. a) zákona č. 549/2011 Z. z.].“
-
 Ustanovenie otvára druhú časť zákona, ktorá upravuje postup, keď Slovenská republika vystupuje ako štát pôvodu a jej súd zvažuje odovzdanie výkonu svojho rozhodnutia do iného členského štátu. Odsek 1 vymedzuje predpoklady odovzdania: odsúdený sa musí nachádzať na území Slovenskej republiky alebo vykonávajúceho členského štátu a zároveň musí byť splnená jedna z alternatív v písmenách a) až c). Tie zrkadlovo zodpovedajú podmienkam podľa § 4 ods. 1 – odsúdený je štátnym občanom vykonávajúceho štátu s obvyklým pobytom v ňom [písm. a)], je jeho občanom bez obvyklého pobytu, ale má byť po prepustení na základe právoplatného súdneho alebo správneho rozhodnutia vyhostený práve do tohto štátu [písm. b)], alebo príslušný orgán vykonávajúceho štátu s prevzatím súhlasí [písm. c)].
 
 Odsek 2 vyjadruje fakultatívnu povahu odovzdania. Súd, ktorý rozhodnutie vydal, „môže“ výkon odovzdať, a to z dôvodu vhodnosti a účelnosti z hľadiska úspešného začlenenia odsúdeného do spoločnosti alebo úspešnosti jeho liečby. Druhé kritérium sa uplatní najmä pri ochrannom liečení formou ústavného liečenia, ktoré § 3 písm. b) zaraďuje medzi trestné sankcie spojené s odňatím slobody. Podnet môže vzísť aj od odsúdeného alebo od príslušného orgánu vykonávajúceho štátu, súd však takým návrhom nie je viazaný. Odsúdený teda nemá nárok na odovzdanie výkonu.
@@ -237,6 +251,13 @@ Odsek 5 stanovuje záväzné dôsledky negatívneho vyjadrenia: ak vykonávajúc
 
 Odsek 6 umožňuje súdu, ak sa odsúdený nachádza na území vykonávajúceho štátu, požiadať ešte pred odovzdaním výkonu o zadržanie odsúdeného alebo iné opatrenie, ktoré zabezpečí jeho zotrvanie na území tohto štátu do rozhodnutia o uznaní a výkone. Zrkadlovú úpravu pre prípad, keď o takú žiadosť žiada iný štát slovenský súd, obsahujú § 12 ods. 2 a § 14 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+  > „Záverom najvyšší súd konštatuje, že odvolacie námietky odsúdeného … týkajúce sa skutočnosti, že rozsudkom krajského súdu mali byť porušené ustanovenia § 7 ods. 1, ods. 3, ods. 4 zákona č. 549/2011 Z. z., nie sú dôvodné, keďže uvedené ustanovenia sa nachádzajú v druhej časti zákona č. 549/2011 Z. z., označenej ako „postup slovenských orgánov ako justičných orgánov štátu pôvodu.“ Tieto ustanovenia sa vzťahujú na prípady, keď sa má výkon rozhodnutia, ktorým bolo rozhodnuté o uložení trestnej sankcie spojenej s odňatím slobody, odovzdať zo Slovenskej republiky do iného členského štátu Európskej únie. … Na tieto prípady sa teda nevzťahujú ustanovenia druhej časti zákona č. 549/2011 Z. z. (porušenie ktorých odsúdený namieta), ale tretej časti tohto zákona, nazvanej „Postup slovenských orgánov ako vykonávajúcich justičných orgánov“
+- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
+  > „Zákon č. 549/2011 Z. z. vo vzťahu k uplatneniu zásady špeciality osobitne nerieši otázku dočasného pozastavenia udelenia súhlasu na uznanie a výkon rozhodnutia (prípadne odvolania takéhoto súhlasu odsúdeným, zásada špeciality nie je v tretej hlave piatej časti Trestného poriadku osobitne upravená, Trestný poriadok však všeobecne odvolanie súhlasu s odovzdaním nepovažuje za prekážku uznania cudzieho rozhodnutia), pričom analogicky aj s poukazom na § 7 ods. 1 zákona č. 549/2011 Z. z. nie je možné s takýmto formálnym aktom odsúdeného spájať účinky obnovenia uplatnenia zásady špeciality podľa § 21 zákona č. 549/2011 Z. z.“
+
 ### § 8 — Odovzdanie výkonu rozhodnutia
 
 **Znenie predpisu:**
@@ -258,6 +279,11 @@ Odsek 2 upravuje informovanie odsúdeného. Súd mu doručí oznámenie o odovzd
 Odsek 3 dáva súdu možnosť súčasne požiadať vykonávajúci justičný orgán o oznámenie podmienok úpravy druhu a dĺžky trestu a podmienok podmienečného prepustenia alebo ukončenia výkonu podľa práva vykonávajúceho štátu. Súd tieto informácie posudzuje z hľadiska naplnenia účelu trestu alebo ochranného opatrenia. Ak ich nepovažuje za dostatočné, môže osvedčenie vziať späť podľa § 9 ods. 1 písm. b).
 
 Odsek 4 upravuje preklady. Súd zabezpečí preklad osvedčenia do jazyka podľa § 23; poznámka pod čiarou odkazuje na úpravu prekladateľskej činnosti v § 20 až 25 zákona č. 382/2004 Z. z. o znalcoch, tlmočníkoch a prekladateľoch. Preklad samotného rozhodnutia sa zabezpečuje iba v prípade podľa § 23 ods. 4, teda na žiadosť vykonávajúceho štátu, ktorý taký postup vyhlásil. Pravidlo výrazne znižuje náklady a časovú náročnosť postupu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urto/1/2014](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf) — 30. 1. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-1-2014.md)
+  > „Zmyslom zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, je urýchliť výkon trestných sankcií v rámci štátov Európskej únie … Zároveň jeho cieľom je aj uľahčiť sociálnu nápravu odsúdeného. Na ten účel má slúžiť osvedčenie podľa článku 4 rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008, na ktoré poukazuje § 8 ods. 1 zák. č. 549/2011 Z. z., ktoré tvorí prílohu tohto zákona. Je rovnaké vo všetkých štátoch viazaných uvedeným rámcovým rozhodnutím Rady Európskej únie a za jeho riadne vyplnenie je zodpovedný orgán štátu pôvodu, ktorý odsudzujúce rozhodnutie vydal.“
 
 ### § 9 — Späťvzatie osvedčenia
 

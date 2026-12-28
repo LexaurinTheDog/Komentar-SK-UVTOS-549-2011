@@ -2,8 +2,6 @@
 
 > **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
 
-[Výber z judikatúry NS SR](judikatura/README.md)
-
 > **Téma:** Zákon prenáša do slovenského práva mechanizmus vzájomného uznávania rozsudkov, ktorými sa ukladajú tresty odňatia slobody alebo opatrenia spojené s pozbavením osobnej slobody. Umožňuje, aby odsúdený vykonal sankciu v tom členskom štáte Európskej únie, kde má najlepšie predpoklady na sociálnu nápravu – spravidla v štáte svojho občianstva a obvyklého pobytu –, a nahrádza v týchto vzťahoch zdĺhavejšie postupy podľa medzinárodných zmlúv o odovzdávaní odsúdených osôb.
 
 ## O tomto komentári
@@ -50,7 +48,7 @@ Komentár je rozdelený do troch kapitol:
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú v znení zdroja. Výklad vychádza zo samotného textu zákona, jeho systematiky, poznámok pod čiarou a z preberaného aktu Európskej únie uvedeného v prílohe č. 3, bez využitia komerčných právnych databáz. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a jeho zhoda so zdrojom sa overuje automaticky; poznámky pod čiarou sa uvádzajú v znení zdroja. Výklad vychádza zo samotného textu zákona, jeho systematiky, poznámok pod čiarou a z preberaného aktu Európskej únie uvedeného v prílohe č. 3, bez využitia komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj. Príklady v komentári sú fiktívne.
 
 ## Licencia a výhrada
 
