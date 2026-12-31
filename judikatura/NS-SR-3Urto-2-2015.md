@@ -6,7 +6,7 @@
 | Spisová značka | 3Urto/2/2015 |
 | ECLI | ECLI:SK:NSSR:2015:2015898663.1 |
 | Dátum rozhodnutia | 24. 6. 2015 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-19) |
 

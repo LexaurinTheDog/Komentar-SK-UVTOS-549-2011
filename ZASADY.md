@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [549/2011 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2011/549/)
 
-Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
+Vyťažených bolo 26 judikatúrnych téz z 24 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -31,30 +31,36 @@ Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
 - *NS SR* [4Urto/6/2019](judikatura/NS-SR-4Urto-6-2019.md) ([plný text](https://www.nsud.sk/data/att/5d9/521665.54ae69.pdf)) — 13. 8. 2019, rozsudok, citovaná pasáž
   > „V súvislosti s odvolacou argumentáciou, v ktorej odvolateľ poukazoval na rodinné a sociálne väzby v Českej republike, z ktorého dôvodu mal byť vylúčený dôvod uznania rozhodnutia podľa § 4 ods. 1 písm. a) zák. č. 549/2011 Z. z. odvolací súd upriamuje pozornosť na skutočnosť, že odsúdenému bol cudzozemským rozsudkom podľa § 80 ods. 1, ods. 2 Trestného poriadku ČR uložený aj trest vyhostenia v trvaní osem rokov. Vzhľadom na uložený trest vyhostenia je naplnený dôvod na uznanie a výkon cudzieho rozhodnutia podľa § 4 ods. 1 písm. b) zákona č. 549/2011 Z. z.“
 
+### [§ 6 — Podmienky na odovzdanie výkonu rozhodnutia](01-prva-a-druha-cast-vseobecne-ustanovenia-a-stat-povodu.md#jud-sk-126861)
+
+- *NS SR* [1Urto/1/2020](judikatura/NS-SR-1Urto-1-2020.md) ([PDF, s. 3](https://www.nsud.sk/data/att/c3a/514197.e3d7d4.pdf#page=3))
+
+  > „Najvyšší súd zdôrazňuje, že v predmetnom prípade sa súhlas odsúdeného na odovzdanie výkonu rozhodnutia do vykonávajúceho členského štátu - Slovenskej republiky nevyžaduje [viď čl. 6 bod 2 Rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008; a tiež § 6 ods. 3 písm. a) zákona č. 549/2011 Z. z.].“
+
 ### [§ 7 — Postup pred odovzdaním výkonu rozhodnutia](01-prva-a-druha-cast-vseobecne-ustanovenia-a-stat-povodu.md)
 
-- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, rozsudok, citovaná pasáž
+- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, uznesenie, citovaná pasáž
   > „Záverom najvyšší súd konštatuje, že odvolacie námietky odsúdeného … týkajúce sa skutočnosti, že rozsudkom krajského súdu mali byť porušené ustanovenia § 7 ods. 1, ods. 3, ods. 4 zákona č. 549/2011 Z. z., nie sú dôvodné, keďže uvedené ustanovenia sa nachádzajú v druhej časti zákona č. 549/2011 Z. z., označenej ako „postup slovenských orgánov ako justičných orgánov štátu pôvodu.“ Tieto ustanovenia sa vzťahujú na prípady, keď sa má výkon rozhodnutia, ktorým bolo rozhodnuté o uložení trestnej sankcie spojenej s odňatím slobody, odovzdať zo Slovenskej republiky do iného členského štátu Európskej únie. … Na tieto prípady sa teda nevzťahujú ustanovenia druhej časti zákona č. 549/2011 Z. z. (porušenie ktorých odsúdený namieta), ale tretej časti tohto zákona, nazvanej „Postup slovenských orgánov ako vykonávajúcich justičných orgánov“
-- *NS SR* [5Urto/11/2016](judikatura/NS-SR-5Urto-11-2016.md) ([plný text](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf)) — 22. 12. 2016, rozsudok, citovaná pasáž
+- *NS SR* [5Urto/11/2016](judikatura/NS-SR-5Urto-11-2016.md) ([plný text](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf)) — 22. 12. 2016, uznesenie, citovaná pasáž
   > „Zákon č. 549/2011 Z. z. vo vzťahu k uplatneniu zásady špeciality osobitne nerieši otázku dočasného pozastavenia udelenia súhlasu na uznanie a výkon rozhodnutia (prípadne odvolania takéhoto súhlasu odsúdeným, zásada špeciality nie je v tretej hlave piatej časti Trestného poriadku osobitne upravená, Trestný poriadok však všeobecne odvolanie súhlasu s odovzdaním nepovažuje za prekážku uznania cudzieho rozhodnutia), pričom analogicky aj s poukazom na § 7 ods. 1 zákona č. 549/2011 Z. z. nie je možné s takýmto formálnym aktom odsúdeného spájať účinky obnovenia uplatnenia zásady špeciality podľa § 21 zákona č. 549/2011 Z. z.“
 
 ### [§ 8 — Odovzdanie výkonu rozhodnutia](01-prva-a-druha-cast-vseobecne-ustanovenia-a-stat-povodu.md)
 
-- *NS SR* [5Urto/1/2014](judikatura/NS-SR-5Urto-1-2014.md) ([plný text](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf)) — 30. 1. 2014, rozsudok, citovaná pasáž
+- *NS SR* [5Urto/1/2014](judikatura/NS-SR-5Urto-1-2014.md) ([plný text](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf)) — 30. 1. 2014, uznesenie, citovaná pasáž
   > „Zmyslom zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, je urýchliť výkon trestných sankcií v rámci štátov Európskej únie … Zároveň jeho cieľom je aj uľahčiť sociálnu nápravu odsúdeného. Na ten účel má slúžiť osvedčenie podľa článku 4 rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008, na ktoré poukazuje § 8 ods. 1 zák. č. 549/2011 Z. z., ktoré tvorí prílohu tohto zákona. Je rovnaké vo všetkých štátoch viazaných uvedeným rámcovým rozhodnutím Rady Európskej únie a za jeho riadne vyplnenie je zodpovedný orgán štátu pôvodu, ktorý odsudzujúce rozhodnutie vydal.“
 
 ### [§ 12 — Príslušnosť](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
 
-- *NS SR* [6Urto/4/2019](judikatura/NS-SR-6Urto-4-2019.md) ([plný text](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf)) — 8. 4. 2019, rozsudok, citovaná pasáž
+- *NS SR* [6Urto/4/2019](judikatura/NS-SR-6Urto-4-2019.md) ([plný text](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf)) — 8. 4. 2019, uznesenie, citovaná pasáž
   > „K uvedenému odvolací súd dodáva len to, že citované ustanovenie prednostne rieši príslušnosť krajského súdu, v obvode ktorého má odsúdený trvalé bydlisko. Až keby takého bydliska nebolo, príslušnosť krajského súdu by bola v obvode, kde odsúdený vykonáva trest odňatia slobody.“
-- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, rozsudok, citovaná pasáž
+- *NS SR* [2Urto/9/2017](judikatura/NS-SR-2Urto-9-2017.md) ([plný text](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf)) — 6. 12. 2017, uznesenie, citovaná pasáž
   > „Obvyklým pobytom v zmysle § 12 ods. 1 zákona č. 549/2011 Z. z. v znení zákona č. 344/2012 Z. z. sa na účely tohto zákona rozumie v zmysle § 3 písm. g) tohto zákona trvalý pobyt alebo prechodný pobyt; inštitút trvalého pobytu a prechodného pobytu je upravený v zákone č. 253/1998 Z. z. Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
 
 ### [§ 13 — Rozhodnutie o žiadosti o prevzatie výkonu rozhodnutia](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
 
-- *NS SR* [1Urto/1/2021](judikatura/NS-SR-1Urto-1-2021.md) ([plný text](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf)) — 14. 4. 2021, rozsudok, citovaná pasáž
+- *NS SR* [1Urto/1/2021](judikatura/NS-SR-1Urto-1-2021.md) ([plný text](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf)) — 14. 4. 2021, uznesenie, citovaná pasáž
   > „Námietky odsúdeného, že na území Slovenskej republiky nemá žiadne väzby ani sociálne zázemie, nie sú spôsobilé viesť k zmene napadnutého rozhodnutia. Odsúdený je štátnym občanom Slovenskej republiky a má na jej území obvyklý pobyt, za ktorý sa považuje trvalý pobyt, ak tento nebol odhlásený, a to aj v prípade, ak sa odsúdený v mieste pobytu už reálne nezdržiava, má evidenčný charakter. Sociálne väzby vo vykonávacom štáte je súd povinný skúmať len v prípade, ak je odsúdenou osoba, ktorá nie je štátnym občanom vykonávajúceho štátu a zdržiava sa na území vykonávajúceho štátu“
-- *NS SR* [2Urto/9/2018](judikatura/NS-SR-2Urto-9-2018.md) ([plný text](https://www.nsud.sk/data/att/590/532518.a72b77.pdf)) — 18. 12. 2018, rozsudok, citovaná pasáž
+- *NS SR* [2Urto/9/2018](judikatura/NS-SR-2Urto-9-2018.md) ([plný text](https://www.nsud.sk/data/att/590/532518.a72b77.pdf)) — 18. 12. 2018, uznesenie, citovaná pasáž
   > „Pokiaľ odsúdený v podanom odvolaní namieta, že krajský súd nepostupoval v zmysle § 13 ods. 1 zákona č. 549/2011 Z.z., k tomu je potrebné uviesť, že v zmysle tohto ustanovenia postupuje súd len vtedy, ak rozhoduje o žiadosti príslušného orgánu členského štátu o udelenie súhlasu s prevzatím rozhodnutia na jeho uznanie a výkon do Slovenskej republiky podľa § 4 ods. 1 písm. c) tohto zákona, teda v prípade, že odsúdený sa zdržiava na území Slovenskej republiky alebo na území členského štátu a súd na základe postupu podľa § 13 vysloví súhlas s prevzatím rozhodnutia na jeho uznanie a výkon v Slovenskej republike na základe žiadosti príslušného orgánu členského štátu.“
 
 ### [§ 14 — Väzba](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
@@ -64,7 +70,7 @@ Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
 
 ### [§ 15 — Rozhodnutie súdu](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
 
-- *NS SR* [6Urto/2/2016](judikatura/NS-SR-6Urto-2-2016.md) ([plný text](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf)) — 27. 4. 2016, rozsudok, citovaná pasáž
+- *NS SR* [6Urto/2/2016](judikatura/NS-SR-6Urto-2-2016.md) ([plný text](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf)) — 27. 4. 2016, uznesenie, citovaná pasáž
   > „Podľa § 15 ods. 5 zákona č. 549/2011 Z.z. proti rozsudku o uznaní cudzieho rozhodnutia je prípustné odvolanie, ktoré môže podať odsúdený alebo prokurátor a v zmysle § 518 ods. 4 Tr. por. aj minister spravodlivosti.“
 
 ### [§ 16 — Dôvody odmietnutia](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
@@ -81,14 +87,14 @@ Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
 
 ### [§ 18](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
 
-- *NS SR* [5Urtos/6/2017](judikatura/NS-SR-5Urtos-6-2017.md) ([plný text](https://www.nsud.sk/data/att/1ab/556109.5235dc.pdf)) — 11. 1. 2018, rozsudok, citovaná pasáž
+- *NS SR* [5Urtos/6/2017](judikatura/NS-SR-5Urtos-6-2017.md) ([plný text](https://www.nsud.sk/data/att/1ab/556109.5235dc.pdf)) — 11. 1. 2018, uznesenie, citovaná pasáž
   > „Ak došlo k uznaniu rozhodnutia súdu iného štátu, či už podľa Trestného poriadku alebo podľa zákona č. 549/2011 Z. z., podmienky pre podmienečné prepustenie sa vždy posudzujú podľa Trestného zákona Slovenskej republiky, nie podľa práva štátu, ktorého rozhodnutie sa po jeho uznaní vykonáva. Z tohto dôvodu nie je relevantné, v ktorom momente by odsúdený v Rakúsku splnil formálnu podmienku pre podmienečné prepustenie. Formulovaný záver pritom nijako nepopiera zásadu zákazu zhoršenia postavenia odsúdeného (bližšie viď uznesenie najvyššieho súdu zo 7. apríla 2016, sp. zn. 5 Urtost 2/2016 zverejnené v Zbierke stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 5/2017).“
-- *NS SR* [5Urto/8/2014](judikatura/NS-SR-5Urto-8-2014.md) ([plný text](https://www.nsud.sk/data/att/d5a/662936.cc1d0d.pdf)) — 27. 11. 2014, rozsudok, citovaná pasáž
+- *NS SR* [5Urto/8/2014](judikatura/NS-SR-5Urto-8-2014.md) ([plný text](https://www.nsud.sk/data/att/d5a/662936.cc1d0d.pdf)) — 27. 11. 2014, uznesenie, citovaná pasáž
   > „Ak by sa teda na základe predpokladaných skutočností uvedených vo vyššie citovanom ustanovení, až po uznaní rozhodnutia štátu pôvodu na území Slovenskej republiky stalo také rozhodnutie nevykonateľným, potom by prichádzal do úvahy postup podľa citovaného § 18 ods. 3 uvedeného zákona.“
 
 ### [§ 19 — Späťvzatie osvedčenia zo strany štátu pôvodu](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
 
-- *NS SR* [3Urto/2/2015](judikatura/NS-SR-3Urto-2-2015.md) ([plný text](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf)) — 24. 6. 2015, rozsudok, citovaná pasáž
+- *NS SR* [3Urto/2/2015](judikatura/NS-SR-3Urto-2-2015.md) ([plný text](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf)) — 24. 6. 2015, uznesenie, citovaná pasáž
   > „Osvedčenie bolo späťvzaté orgánom štátu pôvodu pred právoplatným rozhodnutím o uznaní a výkone … preto najvyšší súd postupom podľa § 518 ods. 4 Trestného poriadku zrušil rozsudok krajského súdu a následne postupom podľa § 19 ods. 1 zákona č. 549/2011 Z.z. zobral na vedomie späťvzatie osvedčenia justičným orgánom štátu pôvodu.“
 
 ### [§ 21 — Zásada špeciality](02-tretia-a-stvrta-cast-vykonavajuci-stat-a-specialita.md)
@@ -100,7 +106,7 @@ Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
 
 ### [§ 22 — Spôsob styku a zasielanie písomností](03-piata-cast-spolocne-ustanovenia-a-prilohy.md)
 
-- *NS SR* [5Urto/4/2019](judikatura/NS-SR-5Urto-4-2019.md) ([plný text](https://www.nsud.sk/data/att/ec5/521000.b422d7.pdf)) — 9. 9. 2019, rozsudok, citovaná pasáž
+- *NS SR* [5Urto/4/2019](judikatura/NS-SR-5Urto-4-2019.md) ([plný text](https://www.nsud.sk/data/att/ec5/521000.b422d7.pdf)) — 9. 9. 2019, uznesenie, citovaná pasáž
   > „K námietke, podľa ktorej súdy o podanej žiadosti nemohli konať, lebo v rozpore s § 518 ods. 1 Tr. por. nebola podaná prostredníctvom MS SR, súd upozorňuje, že v prejednávanej veci nejde o konanie podľa 5. časti III. hlavy Trestného poriadku, ale o konanie podľa zákona č. 549/2011 Z. z.; v tomto konaní podľa § 12 ods. 3 v spojení s § 22 zákona č. 549/2011 Z. z. prebieha komunikácia medzi justičnými orgánmi priamo“
 
 ### [§ 23 — Preklady](03-piata-cast-spolocne-ustanovenia-a-prilohy.md)
@@ -117,5 +123,5 @@ Vyťažených bolo 25 judikatúrnych téz z 23 miestnych rozhodnutí.
 
 ### [§ 31 — Prechodné ustanovenie](03-piata-cast-spolocne-ustanovenia-a-prilohy.md)
 
-- *NS SR* [5Urto/11/2016](judikatura/NS-SR-5Urto-11-2016.md) ([plný text](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf)) — 22. 12. 2016, rozsudok, citovaná pasáž
+- *NS SR* [5Urto/11/2016](judikatura/NS-SR-5Urto-11-2016.md) ([plný text](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf)) — 22. 12. 2016, uznesenie, citovaná pasáž
   > „Čo sa týka tretieho okruhu odvolacích dôvodov, v súlade s § 31 zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, tu nie je dôležitá okolnosť, kedy bol vydaný napadnutý rozsudok, ale kedy štát pôvodu požiadal o výkon rozhodnutia, čo bolo už za účinnosti predmetného zákona.“

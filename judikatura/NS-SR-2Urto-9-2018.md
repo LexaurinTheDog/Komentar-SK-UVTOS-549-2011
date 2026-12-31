@@ -6,7 +6,7 @@
 | Spisová značka | 2Urto/9/2018 |
 | ECLI | ECLI:SK:NSSR:2018:9018200112.1 |
 | Dátum rozhodnutia | 18. 12. 2018 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/590/532518.a72b77.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-13) |
 

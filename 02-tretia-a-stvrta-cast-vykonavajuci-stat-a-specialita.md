@@ -28,10 +28,10 @@ Príklad: Odsúdený s posledným trvalým pobytom v Prešove vykonáva trest v 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Urto/4/2019](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf) — 8. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-4-2019.md)
+- *NS SR* [6Urto/4/2019](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf) — 8. 4. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Urto-4-2019.md)
   > „K uvedenému odvolací súd dodáva len to, že citované ustanovenie prednostne rieši príslušnosť krajského súdu, v obvode ktorého má odsúdený trvalé bydlisko. Až keby takého bydliska nebolo, príslušnosť krajského súdu by bola v obvode, kde odsúdený vykonáva trest odňatia slobody.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 ods. 1, ktoré viazalo príslušnosť na obvyklý pobyt odsúdeného; súčasné znenie hovorí o trvalom alebo poslednom trvalom pobyte.
-- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
   > „Obvyklým pobytom v zmysle § 12 ods. 1 zákona č. 549/2011 Z. z. v znení zákona č. 344/2012 Z. z. sa na účely tohto zákona rozumie v zmysle § 3 písm. g) tohto zákona trvalý pobyt alebo prechodný pobyt; inštitút trvalého pobytu a prechodného pobytu je upravený v zákone č. 253/1998 Z. z. Hlásenie na taký pobyt (§ 2 ods. 2, § 3 ods. 7, § 8 ods. 2 zákona č. 253/1998 Z. z.) má evidenčný charakter a jeho účinky, ak nedošlo k ohláseniu skončenia trvalého alebo prechodného pobytu alebo k zrušeniu záznamu o prechodnom pobyte, pretrvávajú aj v prípade, ak sa dotknutá osoba už v mieste hláseného pobytu nezdržiava“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 12 ods. 1 (obvyklý pobyt podľa § 3 písm. g); súčasné znenie viaže príslušnosť na trvalý alebo posledný trvalý pobyt.
 
@@ -53,9 +53,9 @@ Príklad: Štátny občan tretieho štátu odsúdený v inom členskom štáte �
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Urto/1/2021](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf) — 14. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Urto-1-2021.md)
+- *NS SR* [1Urto/1/2021](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf) — 14. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Urto-1-2021.md)
   > „Námietky odsúdeného, že na území Slovenskej republiky nemá žiadne väzby ani sociálne zázemie, nie sú spôsobilé viesť k zmene napadnutého rozhodnutia. Odsúdený je štátnym občanom Slovenskej republiky a má na jej území obvyklý pobyt, za ktorý sa považuje trvalý pobyt, ak tento nebol odhlásený, a to aj v prípade, ak sa odsúdený v mieste pobytu už reálne nezdržiava, má evidenčný charakter. Sociálne väzby vo vykonávacom štáte je súd povinný skúmať len v prípade, ak je odsúdenou osoba, ktorá nie je štátnym občanom vykonávajúceho štátu a zdržiava sa na území vykonávajúceho štátu“
-- *NS SR* [2Urto/9/2018](https://www.nsud.sk/data/att/590/532518.a72b77.pdf) — 18. 12. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2018.md)
+- *NS SR* [2Urto/9/2018](https://www.nsud.sk/data/att/590/532518.a72b77.pdf) — 18. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2018.md)
   > „Pokiaľ odsúdený v podanom odvolaní namieta, že krajský súd nepostupoval v zmysle § 13 ods. 1 zákona č. 549/2011 Z.z., k tomu je potrebné uviesť, že v zmysle tohto ustanovenia postupuje súd len vtedy, ak rozhoduje o žiadosti príslušného orgánu členského štátu o udelenie súhlasu s prevzatím rozhodnutia na jeho uznanie a výkon do Slovenskej republiky podľa § 4 ods. 1 písm. c) tohto zákona, teda v prípade, že odsúdený sa zdržiava na území Slovenskej republiky alebo na území členského štátu a súd na základe postupu podľa § 13 vysloví súhlas s prevzatím rozhodnutia na jeho uznanie a výkon v Slovenskej republike na základe žiadosti príslušného orgánu členského štátu.“
 
 ### § 14 — Väzba
@@ -113,8 +113,12 @@ Príklad: Odsúdený v odvolaní namieta, že ho súd štátu pôvodu odsúdil n
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Urto/2/2016](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf) — 27. 4. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Urto-2-2016.md)
+- *NS SR* [6Urto/2/2016](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf) — 27. 4. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Urto-2-2016.md)
   > „Podľa § 15 ods. 5 zákona č. 549/2011 Z.z. proti rozsudku o uznaní cudzieho rozhodnutia je prípustné odvolanie, ktoré môže podať odsúdený alebo prokurátor a v zmysle § 518 ods. 4 Tr. por. aj minister spravodlivosti.“
+
+**Odvolanie odsúdeného proti uznaniu (§ 15 ods. 5).** Odsúdený podal odvolanie ihneď do zápisnice pri vyhlásení rozsudku. Písomné odôvodnenie prostredníctvom obhajcu nasledovalo neskôr. Najvyšší súd považoval odvolanie za včasné a podané oprávnenou osobou. Vecne sa zaoberal možnosťou pokračovať vo výkone trestu na Slovensku vrátane námietky proti prevzatiu jeho výmery.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
 
 ### § 16 — Dôvody odmietnutia
 
@@ -183,6 +187,30 @@ Príklad: Z osvedčenia vyplýva, že odsúdený sa konania v štáte pôvodu ne
 
 #### Uznanie a výkon
 
+**Totožnosť skutku pri opakovanom neplatení výživného.** Zo slovenského registra trestov vyplynulo aj odsúdenie za zanedbanie povinnej výživy. Slovenský trestný rozkaz sa však týkal obdobia od marca 2015 do decembra 2016, kým uznávaný český trestný príkaz zachytával obdobie od júla 2012 do decembra 2014. Krajský súd nezistil skoršie slovenské rozhodnutie o tom istom skutku podľa § 16 ods. 1 písm. a). Najvyšší súd jeho dôvody prevzal.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Námietka neskoršieho podmienečného prepustenia.** Odsúdený porovnával časť trestu potrebnú na prepustenie v Rakúsku a na Slovensku. Najvyšší súd vychádzal z osvedčenia, podľa ktorého v tejto veci samotné uplynutie času nezakladalo nárok na prepustenie v štáte pôvodu. V uvádzanom rozdiele preto nenašiel dôvod na odmietnutie uznania. Nerozhodoval o budúcom návrhu na prepustenie.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Urto/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122628), ECLI:SK:NSSR:2021:4020200481.1.*
+
+**Kasačný opravný prostriedok v štáte pôvodu.** Odsúdený poukázal na podanie kasačného opravného prostriedku v Poľsku a návrhu na odklad. Najvyšší súd samotné podanie opravného prostriedku nepovažoval za dôvod odmietnutia uznania. Z uznesenia nevyplýva, že by poľský súd odklad povolil. Účinky takého rozhodnutia preto tento prípad nerieši.
+
+*NS SR, uznesenie zo dňa 21. 10. 2020, [4Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123378), ECLI:SK:NSSR:2020:5020010014.1.*
+
+**Kontrola osvedčenia a ďalších listín.** Pri preverovaní dôvodov povinného odmietnutia súd porovnal osvedčenie s rozsudkom a ďalšími podkladmi štátu pôvodu. Overoval okrem iného osobnú účasť odsúdeného v pôvodnom konaní aj dĺžku zostávajúceho trestu ku dňu doručenia osvedčenia. Zistil, že zostávalo vykonať aspoň šesť mesiacov. Výhodnejšie pracovné podmienky v Rakúsku medzi dôvody odmietnutia nezaradil.
+
+*NS SR, uznesenie zo dňa 27. 10. 2020, [1Urto/4/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125109), ECLI:SK:NSSR:2020:5020010011.1.*
+
+**Udelený súhlas a jeho potrebnosť.** Pri preverovaní dôvodu odmietnutia podľa § 16 ods. 1 písm. g) v prípade poľského rozsudku súd uviedol dve samostatné zistenia. Odsúdený súhlas udelil a súd navyše vyhodnotil jeho súhlas v danej veci ako nepotrebný podľa § 6 ods. 3 písm. a). Odvolanie smerovalo k nahradeniu trestu miernejšou sankciou.
+
+*NS SR, uznesenie zo dňa 19. 11. 2020, [4Urto/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123308), ECLI:SK:NSSR:2020:4020200130.1.*
+
+**Neúplné osvedčenie pri konaní v neprítomnosti (§ 16 ods. 1 písm. j).** Osvedčenie uvádzalo neúčasť odsúdeného, no neboli v ňom vyznačené údaje o výnimke. Odsúdený poprel vedomosť o pojednávaní aj splnomocnenie obhajcu. Najvyšší súd porovnal osvedčenie s európskym zatýkacím rozkazom a talianskym rozsudkom. Opieral sa najmä o údaje o predvolaní a skutočnom zastupovaní na pojednávaní. Len v kontexte týchto listín označil nedostatok za formálny a ďalší dopyt za nadbytočný. Uznesenie preto nedáva odpoveď pre situáciu, keď chýbajúce údaje nemožno overiť ani z ďalších podkladov.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
+
 ### § 17
 
 **Znenie predpisu:**
@@ -212,6 +240,38 @@ Príklad: Súd štátu pôvodu uložil trest odňatia slobody v trvaní, ktoré 
   >
   > „Ak z rozhodnutia súdu štátu pôvodu nevyplýva, že by ako kritérium pre uloženie trestu odňatia slobody odsúdenému (v danom prípade spôsobu jeho výkonu), bolo vzaté do úvahy jeho predchádzajúce odsúdenie, nemôže to mať odraz ani vo výroku rozhodnutia konajúceho súdu Slovenskej republiky o zaradení odsúdeného na výkon trestu odňatia slobody, pretože by sa tým menili v neprospech odsúdeného kritéria, ktoré použil súd štátu pôvodu pri svojom rozhodovaní o treste“
 
+**Zákaz sprísnenia pri prevzatí trestu.** Najvyšší súd pri odseku 4 zdôraznil druh a výmeru sankcie. Český trest odňatia slobody v trvaní dvanásť rokov a šesť mesiacov ponechal bez premeny a rozhodol aj o zaradení do ústavu. Od týchto otázok oddelil prípadné neskoršie podmienečné prepustenie.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
+**Zlučiteľnosť dĺžky trestu.** Krajský súd porovnal uložených šesť mesiacov odňatia slobody s hornou hranicou dvoch rokov podľa vtedajšieho § 207 ods. 1 Trestného zákona. Dĺžku trestu preto ponechal bez úpravy. Keďže nezistil ani dôvod odmietnutia, rozhodol o uznaní a výkone českého trestného príkazu v spojení s uznesením o výkone pôvodne podmienečne odloženého trestu. Najvyšší súd tento postup podľa § 17 ods. 1 akceptoval.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Pokračovanie vo výkone trestu bez premeny a výber ústavu.** Pri prevzatí rakúskeho trestu zostali jeho druh a výmera zachované. Krajský súd zároveň určil stupeň stráženia. Najvyšší súd aj pri tomto výroku požadoval zachovať čo najväčšiu zhodu s pôvodnou sankciou a zabrániť zhoršeniu postavenia odsúdeného. Keďže viedenský rozsudok neumožnil spoľahlivo porovnať režimy výkonu, prijal zaradenie do minimálneho stupňa.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Urto/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122628), ECLI:SK:NSSR:2021:4020200481.1.*
+
+**Možnosť skoršieho prepustenia v štáte pôvodu.** Odsúdený žiadal dokončiť výkon trestu v Rakúsku aj vzhľadom na blížiace sa rozhodovanie o podmienečnom prepustení. Keďže súd nezistil dôvod odmietnutia podľa § 16, uznanie a rozhodnutie o výkone považoval podľa § 17 ods. 1 za povinné. O samotnom podmienečnom prepustení nemohol rozhodnúť už v tomto konaní.
+
+*NS SR, uznesenie zo dňa 27. 10. 2020, [1Urto/4/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125109), ECLI:SK:NSSR:2020:5020010011.1.*
+
+**Druh a dĺžka sankcie.** Možnosť skoršieho podmienečného prepustenia v štáte pôvodu podľa najvyššieho súdu neodôvodňovala odmietnutie uznania ani záver o sprísnení druhu alebo dĺžky trestu. V tejto časti odôvodnenia súd označil § 17 ods. 3. Zákaz uložiť prísnejšiu sankciu podľa druhu alebo dĺžky obsahoval v znení účinnom 26. 1. 2021 odsek 4.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124611), ECLI:SK:NSSR:2021:1020201260.1.*
+
+**Hranice úpravy poľského trestu.** Pri posúdení obojstrannej trestnosti súd vychádzal zo slovenskej sadzby sedem až dvanásť rokov. Uložený trojročný trest ponechal bez zvýšenia, pretože sprísneniu bránil § 17 ods. 4. Druh a dĺžku trestu zároveň považoval za zlučiteľné so slovenským právom. Samotná požiadavka odsúdeného na miernejší trest neodôvodňovala jeho premenu.
+
+*NS SR, uznesenie zo dňa 19. 11. 2020, [4Urto/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123308), ECLI:SK:NSSR:2020:4020200130.1.*
+
+**Návrh na nahradenie sankcie (§ 17 ods. 2).** Odsúdený odvodzoval nezlučiteľnosť ročného trestu od súčtu jeho dĺžky s už vykonaným slovenským trestom. Najvyšší súd odmietol východisko, že pri uznaní mal byť uložený súhrnný trest. Druh aj výmeru preberanej sankcie považoval za zlučiteľné so slovenským právom. Návrh obhajoby na skrátenie trestu na najviac dva mesiace tak neuspel.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
+
+**Zákaz zhoršenia postavenia pri zaradení do ústavu.** Najvyšší súd vztiahol požiadavku čo najväčšej zhody s pôvodnou sankciou aj na stupeň stráženia. Odkázal pritom na rozsudok 2 Urto 5/2013. V posudzovanej veci nebolo možné porovnať talianske podmienky s jednotlivými slovenskými stupňami. Minimálny stupeň ostal zachovaný z procesného dôvodu. Po odvolaní podanom iba odsúdeným nemohol súd zvoliť prísnejší režim. Výsledok preto nepotvrdzuje faktickú zhodu oboch režimov.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
+
 ### § 18
 
 **Znenie predpisu:**
@@ -236,10 +296,30 @@ Príklad: Odsúdený strávil v štáte pôvodu osem mesiacov vo výkone trestu 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Urtos/6/2017](https://www.nsud.sk/data/att/1ab/556109.5235dc.pdf) — 11. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urtos-6-2017.md)
+- *NS SR* [5Urtos/6/2017](https://www.nsud.sk/data/att/1ab/556109.5235dc.pdf) — 11. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urtos-6-2017.md)
   > „Ak došlo k uznaniu rozhodnutia súdu iného štátu, či už podľa Trestného poriadku alebo podľa zákona č. 549/2011 Z. z., podmienky pre podmienečné prepustenie sa vždy posudzujú podľa Trestného zákona Slovenskej republiky, nie podľa práva štátu, ktorého rozhodnutie sa po jeho uznaní vykonáva. Z tohto dôvodu nie je relevantné, v ktorom momente by odsúdený v Rakúsku splnil formálnu podmienku pre podmienečné prepustenie. Formulovaný záver pritom nijako nepopiera zásadu zákazu zhoršenia postavenia odsúdeného (bližšie viď uznesenie najvyššieho súdu zo 7. apríla 2016, sp. zn. 5 Urtost 2/2016 zverejnené v Zbierke stanovísk Najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod č. 5/2017).“
-- *NS SR* [5Urto/8/2014](https://www.nsud.sk/data/att/d5a/662936.cc1d0d.pdf) — 27. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-8-2014.md)
+- *NS SR* [5Urto/8/2014](https://www.nsud.sk/data/att/d5a/662936.cc1d0d.pdf) — 27. 11. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urto-8-2014.md)
   > „Ak by sa teda na základe predpokladaných skutočností uvedených vo vyššie citovanom ustanovení, až po uznaní rozhodnutia štátu pôvodu na území Slovenskej republiky stalo také rozhodnutie nevykonateľným, potom by prichádzal do úvahy postup podľa citovaného § 18 ods. 3 uvedeného zákona.“
+
+**Kto rozhoduje o podmienečnom prepustení (§ 18 ods. 1).** Najvyšší súd potvrdil príslušnosť Krajského súdu v Banskej Bystrici rozhodnúť o návrhu na podmienečné prepustenie. Oprávnenie prijať toto následné rozhodnutie vyvodil z toho, že krajský súd rozhodol o uznaní a výkone cudzieho rozhodnutia. Pri samotnom posúdení návrhu skúmal aj skoršie odsúdenia a návraty k trestnej činnosti napriek vykonaným trestom. Sťažnosť odsúdeného zamietol.
+
+*NS SR, uznesenie zo dňa 23. 6. 2021, [1Urtos/2/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172484), ECLI:SK:NSSR:2021:6020010013.1.*
+
+**Určenie ústavu na výkon trestu.** Krajský súd pri uznaní použil § 18 ods. 1 spolu s § 48 ods. 2 písm. a) Trestného zákona. Keďže odsúdený dovtedy trest odňatia slobody nevykonával, určil minimálny stupeň stráženia. Porovnal ho aj so spôsobom výkonu určeným v štáte pôvodu a nezistil zhoršenie postavenia odsúdeného. Najvyšší súd tieto konkrétne dôvody prevzal bez toho, aby stanovil všeobecné pravidlo prevodu medzi stupňami stráženia.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Námietka proti príslušnosti po uznaní cudzieho rozhodnutia.** Prokurátorka namietala, že krajský súd pri uznaní postupoval podľa § 515 ods. 2 písm. b) Trestného poriadku. Najvyšší súd odlíšil otázku pôvodného postupu pri uznaní od príslušnosti na následné rozhodnutie o podmienečnom prepustení. Pri tejto druhej otázke použil ods. 1 ako osobitnú úpravu vo vzťahu k Trestnému poriadku. Za vecne aj miestne príslušný označil Krajský súd v Banskej Bystrici, ktorý rozhodol o uznaní.
+
+*NS SR, uznesenie zo dňa 24. 9. 2015, [6Urtos/1/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=162890), ECLI:SK:NSSR:2015:9015898839.1.*
+
+**Návrh na prepustenie po uznaní cudzieho trestu.** O návrhu odsúdeného rozhodoval Krajský súd v Košiciach, ktorý predtým uznal české rozhodnutie. Pri preskúmaní jeho uznesenia Najvyšší súd vychádzal z oprávnenia podľa odseku 1. Dôvodom zrušenia bol spôsob určenia potrebnej časti trestu podľa Trestného zákona. Príslušnosť uznávajúceho súdu zostala zachovaná.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
+
+**Neskoršia strata vykonateľnosti.** Súd oddelil tvrdenie o podaní mimoriadneho opravného prostriedku a zámer podať ďalšie návrhy od ich možného výsledku. Pre postup podľa § 18 ods. 3 je v tejto súvislosti podstatná informácia justičného orgánu štátu pôvodu o okolnosti, v dôsledku ktorej sa rozhodnutie stalo nevykonateľným. Pri rozhodovaní o odvolaní súd taký výsledok nekonštatoval.
+
+*NS SR, uznesenie zo dňa 14. 4. 2021, [1Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122597), ECLI:SK:NSSR:2021:8020200656.2.*
 
 ### § 19 — Späťvzatie osvedčenia zo strany štátu pôvodu
 
@@ -259,8 +339,16 @@ Príklad: Rozsudok o uznaní a výkone nadobudne právoplatnosť, odsúdený vš
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Urto/2/2015](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf) — 24. 6. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Urto-2-2015.md)
+- *NS SR* [3Urto/2/2015](https://www.nsud.sk/data/att/04d/661791.4f24a1.pdf) — 24. 6. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Urto-2-2015.md)
   > „Osvedčenie bolo späťvzaté orgánom štátu pôvodu pred právoplatným rozhodnutím o uznaní a výkone … preto najvyšší súd postupom podľa § 518 ods. 4 Trestného poriadku zrušil rozsudok krajského súdu a následne postupom podľa § 19 ods. 1 zákona č. 549/2011 Z.z. zobral na vedomie späťvzatie osvedčenia justičným orgánom štátu pôvodu.“
+
+**Konanie pred späťvzatím osvedčenia.** V odvolacom konaní Najvyšší súd 29. mája 2018 prerušil konanie o uznaní a výkone českého rozsudku. Súdnemu dvoru Európskej únie položil okrem iného otázku, aký význam majú väzby odsúdeného na vykonávajúci štát pre jeho sociálnu nápravu.
+
+*NS SR, uznesenie zo dňa 29. 5. 2018, [2Urto/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137553), ECLI:SK:NSSR:2018:3017200390.1.*
+
+**Späťvzatie počas odvolacieho konania (§ 19 ods. 1).** Krajský súd v Ústí nad Labem oznámil späťvzatie osvedčenia listom zo 4. marca 2019. Súdny dvor Európskej únie 1. októbra 2019 prejudiciálne konanie zastavil. Najvyšší súd potom v tej istej veci rozhodol o pokračovaní v konaní. Na základe odvolania odsúdeného zrušil v celom rozsahu rozsudok krajského súdu o uznaní a výkone trestu a podľa § 19 ods. 1 vzal späťvzatie osvedčenia na vedomie.
+
+*NS SR, uznesenie zo dňa 22. 10. 2019, [2Urto/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=128828), ECLI:SK:NSSR:2019:3017200390.2.*
 
 ### § 20 — Informačná povinnosť
 
@@ -347,3 +435,7 @@ Príklad: Osoba odovzdaná na Slovensko na výkon trestu za lúpež je po prepus
   *Poznámka:* Ide o súhlas štátu pôvodu s ďalším trestným stíhaním odovzdanej osoby (§ 21 ods. 2 písm. g).
 - *NS SR* [4Tdo/79/2015](https://www.nsud.sk/data/att/c93/605702.048764.pdf) — 2. 2. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Tdo-79-2015.md)
   > „Keďže rozhodnutie, ktorým bol obvinený … odsúdený za trestný čin spáchaný pred vydaním do Slovenskej republiky nadobudlo právoplatnosť, dodatočný súhlas vydávajúceho štátu (Rakúskej republiky) už nie je možné získať. Za týchto okolností je zrejmé, že trestné stíhanie obvineného … za uvedený trestný čin bolo neprípustné a malo byť zastavené z dôvodu obsiahnutom v ustanovení § 9 ods. 1 písm. b/ Tr. por.“
+
+**Súhlas štátu pôvodu s ďalším stíhaním.** Pri odvolacej námietke prokurátora súd vychádzal z výnimky podľa odseku 2 písm. g). Na žiadosť Najvyššieho súdu udelila Česká republika súhlas s rozšírením trestného stíhania na konkrétne skutky prejednávané na Okresnom súde Košice II. Súd preto v tomto rozsahu námietku prokurátora akceptoval.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*

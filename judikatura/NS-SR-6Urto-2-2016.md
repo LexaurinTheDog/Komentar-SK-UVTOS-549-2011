@@ -6,7 +6,7 @@
 | Spisová značka | 6Urto/2/2016 |
 | ECLI | ECLI:SK:NSSR:2016:8015000003.1 |
 | Dátum rozhodnutia | 27. 4. 2016 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/3c5/659597.070d46.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-15) |
 

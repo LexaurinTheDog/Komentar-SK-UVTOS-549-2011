@@ -26,6 +26,10 @@ Odsek 2 obmedzuje časovú a teritoriálnu pôsobnosť zákona na vzťahy s tým
 
 Príklad: Slovenský súd zvažuje odovzdanie výkonu trestu do členského štátu, o ktorom zistí, že rámcové rozhodnutie zatiaľ neprevzal. Postup podľa tohto zákona v takom prípade nepoužije a odovzdanie výkonu môže riešiť len na inom právnom základe.
 
+**Hranice uznania českého rozsudku.** Krajský súd uznal vo vzťahu k odsúdenému celý rozsudok vrátane vyhostenia a náhrady škody. Najvyšší súd pri výklade predmetu zákona v spojení s § 3 vymedzil rozsah uznania na výrok o vine a treste odňatia slobody. Uznanie vyhostenia a náhrady škody v tomto konaní vylúčil.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
 ### § 2 — Vzťah k medzinárodným zmluvám
 
 **Znenie predpisu:**
@@ -87,6 +91,10 @@ Písmená c) a d) definujú „štát pôvodu“ a „vykonávajúci štát“ f
   > „Inými slovami, pri rozhodovaní o uznaní a výkone rozhodnutia je treba prihliadať aj na ďalšie prípadne vydané rozhodnutia, ktoré majú vplyv na pôvodne uloženú trestnú sankciu. Ak teda druhá veta § 517 ods. 1 Tr. por. v spojení s § 29 zákona č. 549/2011 Z. z. (vo vzťahu k dĺžke a druhu sankcie viď § 17 ods. 4 zákona č. 549/2011 Z. z.) zakotvuje zásadu, podľa ktorej slovenský súd nesmie uložiť trest prísnejší, ako bol trest uložený v cudzom rozhodnutí … potom je toto ustanovenie potrebné vykladať v kontexte všetkých ďalších cudzích rozhodnutí, ktoré na takto uložený trest - vrátane spôsobu jeho výkonu, mali vplyv“
 
 #### Rozsah pôsobnosti
+
+**Rozhodnutie a sankcia spojená s odňatím slobody.** Najvyšší súd použil vymedzenie oboch pojmov podľa písm. a) a b) pri posúdení českého rozsudku s viacerými výrokmi. Zo skutočnosti, že rozsudok ukladal aj odňatie slobody, nevyplývala právomoc uznať podľa tohto zákona aj desaťročné vyhostenie a náhradu škody.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
 
 ### § 4
 
@@ -181,6 +189,42 @@ Príklad: Súd iného členského štátu odsúdi slovenského občana s obvykl�
 - *NS SR* [4Urto/6/2019](https://www.nsud.sk/data/att/5d9/521665.54ae69.pdf) — 13. 8. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Urto-6-2019.md)
   > „V súvislosti s odvolacou argumentáciou, v ktorej odvolateľ poukazoval na rodinné a sociálne väzby v Českej republike, z ktorého dôvodu mal byť vylúčený dôvod uznania rozhodnutia podľa § 4 ods. 1 písm. a) zák. č. 549/2011 Z. z. odvolací súd upriamuje pozornosť na skutočnosť, že odsúdenému bol cudzozemským rozsudkom podľa § 80 ods. 1, ods. 2 Trestného poriadku ČR uložený aj trest vyhostenia v trvaní osem rokov. Vzhľadom na uložený trest vyhostenia je naplnený dôvod na uznanie a výkon cudzieho rozhodnutia podľa § 4 ods. 1 písm. b) zákona č. 549/2011 Z. z.“
 
+**Ako vymedziť skutok pri skúmaní obojstrannej trestnosti (§ 4 ods. 1 až 3).** V prvej veci orgán štátu pôvodu v osvedčení neoznačil žiadnu z kategórií podľa odseku 3. Najvyšší súd preto skúmal, či sú základné skutkové okolnosti opísané v rakúskom rozsudku trestné aj podľa slovenského práva. Tri body rozsudku opisovali jediný skutok pozostávajúci z viacerých čiastkových útokov. Rakúska kvalifikácia utajenia dokladov nevyžadovala samostatný slovenský ekvivalent. Krajský súd podľa najvyššieho súdu nesprávne priradil tejto kvalifikácii § 352 Trestného zákona, hoci správne uzavrel, že podmienka obojstrannej trestnosti bola splnená.
+
+*NS SR, rozsudok zo 16. 8. 2016, [2Urto/1/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=154478), ECLI:SK:NSSR:2016:4016898270.1, výrok a odôvodnenie k obojstrannej trestnosti.*
+
+**Ak osvedčenie pokrýva len časť konania.** V druhej veci sa označená kategória vzťahovala iba na samostatný skutok v bode B. Pri ostatných skutkoch súd skúmal obojstrannú trestnosť. Z opisu konania vyčítal, že body C a E.1 boli súčasťou skutku v bode A.1 a bod E.2 bol súčasťou skutku v bode D. Aj tu preto posudzoval utajenie dokladov v rámci príslušného skutku. Na rozdiel od krajského súdu dospel k záveru, že podmienka bola splnená. V oboch veciach najvyšší súd rozsudok krajského súdu zrušil a sám rozhodol o uznaní a výkone rakúskeho rozsudku.
+
+*NS SR, rozsudok zo 16. 8. 2016, [2Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=154489), ECLI:SK:NSSR:2016:8015000039.1, výrok a odôvodnenie k obojstrannej trestnosti.*
+
+**Osvedčenie bez označenia kategórie trestných činov.** V osvedčení nebol skutok priradený ku kategórii, ktorá by umožnila upustiť od skúmania obojstrannej trestnosti. Krajský súd preto porovnal opis neplnenia vyživovacej povinnosti so slovenskou úpravou a zistil naplnenie znakov § 207 ods. 1 Trestného zákona. Pri posúdení väzby na Slovensko vychádzal zo slovenského občianstva a z údajov o trvalom pobyte. Najvyšší súd na tieto zistenia odkázal.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Dve podmienky upustenia od skúmania obojstrannej trestnosti.** Pri rakúskom odsúdení súd vychádzal z hornej hranice trestu odňatia slobody najmenej tri roky podľa práva štátu pôvodu a z priradenia činov v osvedčení ku kategórii nedovoleného obchodovania s omamnými a psychotropnými látkami. Práve spojenie týchto údajov podľa odsekov 2 a 3 písm. e) vysvetľuje, prečo osobitne neskúmal trestnosť činov podľa slovenského práva.
+
+*NS SR, uznesenie zo dňa 13. 4. 2021, [2Urto/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122628), ECLI:SK:NSSR:2021:4020200481.1.*
+
+**Preukázanie pobytu pri uznaní poľského rozsudku.** Najvyšší súd pri uplatnení odseku 1 písm. a) vychádzal z potvrdenia okresného úradu, údajov registra obyvateľov a údajov v osvedčení o prítomnosti odsúdeného na Slovensku. Zohľadnil aj preberanie písomností na slovenskej adrese. Na tomto podklade považoval občianstvo aj obvyklý pobyt za preukázané a osobný súhlas s odovzdaním výkonu za nepotrebný.
+
+*NS SR, uznesenie zo dňa 21. 10. 2020, [4Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123378), ECLI:SK:NSSR:2020:5020010014.1.*
+
+**Dve samostatné otázky pri uznaní rakúskeho rozsudku.** Pri posúdení možnosti uznania bez súhlasu podľa § 4 ods. 1 písm. b) vychádzal súd zo slovenského občianstva odsúdeného a z desaťročného zákazu pobytu v Rakúsku. Pri posúdení obojstrannej trestnosti osobitne zohľadnil hornú hranicu sadzby presahujúcu v tejto veci tri roky a označenie kategórie nedovoleného obchodovania s omamnými a psychotropnými látkami v osvedčení. Podľa odsekov 2 a 3 písm. e) preto trestnosť skutku podľa slovenského práva neskúmal.
+
+*NS SR, uznesenie zo dňa 27. 10. 2020, [1Urto/4/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125109), ECLI:SK:NSSR:2020:5020010011.1.*
+
+**Skutočný pobyt pri výkone iného trestu.** Pri skúmaní obvyklého pobytu slovenského občana podľa § 4 ods. 1 písm. a) súd popri evidovanom trvalom pobyte zohľadnil aj údaje z registra trestov o opakovanom konaní v danom okrese a nepretržitý výkon iného trestu na Slovensku od júla 2017. Tieto okolnosti podľa súdu potvrdzovali, že sa odsúdený na Slovensku skutočne zdržiava.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124611), ECLI:SK:NSSR:2021:1020201260.1.*
+
+**Obvyklý pobyt pri uznaní rozhodnutia (§ 4 ods. 1 písm. a).** Popri trestnosti činov aj podľa slovenského práva súd skúmal občianstvo a skutočný pobyt odsúdeného. Vychádzal z jeho prítomnosti na Slovensku a z údajov o trvalom aj prechodnom pobyte. Keďže tieto údaje smerovali k tomu istému štátu, uznesenie nerieši prípad rozporu evidovanej adresy s faktickým pobytom.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
+
+**Význam označenia kategórie trestného činu v osvedčení.** Hoci podľa súdu horná hranica trestu v štáte pôvodu presahovala tri roky, taliansky orgán v osvedčení nepriradil čin k žiadnej z príslušných kategórií. Súd preto skúmal aj jeho trestnosť podľa slovenského práva. Pri preprave a predaji pašovaných tabakových výrobkov vychádzal z možnej kvalifikácie podľa § 279 ods. 1 a ods. 2 písm. a) Trestného zákona. Osobitne overil slovenské občianstvo a obvyklý pobyt odsúdeného.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
+
 ### § 5
 
 **Znenie predpisu:**
@@ -225,6 +269,20 @@ Odsek 3 upravuje súhlas odsúdeného. Pravidlom je, že odovzdanie je možné l
 
 Odsek 4 vylučuje súčasné odovzdanie výkonu do viacerých členských štátov. Pravidlo predchádza duplicitnému výkonu a kolíziám pri rozhodovaní o tom istom treste; ak by súd chcel výkon odovzdať do iného štátu, musí predtým skončiť postup voči prvému štátu, napríklad späťvzatím osvedčenia podľa § 9.
 
+**Nesúhlas s výkonom na Slovensku.** V konaní o uznaní rakúskeho rozsudku najvyšší súd pri posúdení § 16 ods. 1 písm. g) výslovne vychádzal z výnimky podľa § 6 ods. 3 písm. a). V prípade slovenského občana s obvyklým pobytom na Slovensku nepovažoval jeho súhlas za potrebný. Odsúdený už na Slovensku vykonával iný trest.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124611), ECLI:SK:NSSR:2021:1020201260.1.*
+
+<a name="jud-sk-126861"></a>
+
+**Súhlas odsúdeného pri uznaní rakúskeho rozsudku.** Slovenská republika bola v tejto veci vykonávajúcim štátom. Najvyšší súd pri preskúmaní podmienok uznania podľa § 4 ods. 1 písm. a) uviedol, že odsúdený bol občanom Slovenskej republiky a mal na jej území trvalý pobyt. Pri otázke súhlasu odkázal aj na § 6 ods. 3 písm. a). V tomto prípade sa súhlas odsúdeného na odovzdanie výkonu rozhodnutia nevyžadoval. Jeho odvolanie súd zamietol.
+
+*NS SR, rozsudok [1Urto/1/2020](https://www.nsud.sk/data/att/c3a/514197.e3d7d4.pdf#page=3) z 15. 4. 2020, ECLI:SK:NSSR:2020:2020010001.1, výrok a odôvodnenie na s. 2 až 3.* · [Karta rozhodnutia](judikatura/NS-SR-1Urto-1-2020.md)
+
+**Súhlas odsúdeného a smer odovzdania.** Pri uznávaní českého rozhodnutia na Slovensku Najvyšší súd odkázal na § 6 ods. 3 písm. a) v spojení s ods. 1 písm. a). Zistil prítomnosť odsúdeného na Slovensku, slovenské občianstvo aj obvyklý pobyt. Preto nepovažoval jeho nesúhlas odôvodnený starostlivosťou o rodinu za prekážku výkonu trestu. Pri čítaní odkazu treba odlíšiť odovzdanie výkonu do iného štátu upravené v § 6 od postavenia Slovenska ako vykonávajúceho štátu v tejto veci.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
+
 ### § 7 — Postup pred odovzdaním výkonu rozhodnutia
 
 **Znenie predpisu:**
@@ -253,9 +311,9 @@ Odsek 6 umožňuje súdu, ak sa odsúdený nachádza na území vykonávajúceho
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
+- *NS SR* [2Urto/9/2017](https://www.nsud.sk/data/att/5c1/685905.90fc8e.pdf) — 6. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Urto-9-2017.md)
   > „Záverom najvyšší súd konštatuje, že odvolacie námietky odsúdeného … týkajúce sa skutočnosti, že rozsudkom krajského súdu mali byť porušené ustanovenia § 7 ods. 1, ods. 3, ods. 4 zákona č. 549/2011 Z. z., nie sú dôvodné, keďže uvedené ustanovenia sa nachádzajú v druhej časti zákona č. 549/2011 Z. z., označenej ako „postup slovenských orgánov ako justičných orgánov štátu pôvodu.“ Tieto ustanovenia sa vzťahujú na prípady, keď sa má výkon rozhodnutia, ktorým bolo rozhodnuté o uložení trestnej sankcie spojenej s odňatím slobody, odovzdať zo Slovenskej republiky do iného členského štátu Európskej únie. … Na tieto prípady sa teda nevzťahujú ustanovenia druhej časti zákona č. 549/2011 Z. z. (porušenie ktorých odsúdený namieta), ale tretej časti tohto zákona, nazvanej „Postup slovenských orgánov ako vykonávajúcich justičných orgánov“
-- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
+- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
   > „Zákon č. 549/2011 Z. z. vo vzťahu k uplatneniu zásady špeciality osobitne nerieši otázku dočasného pozastavenia udelenia súhlasu na uznanie a výkon rozhodnutia (prípadne odvolania takéhoto súhlasu odsúdeným, zásada špeciality nie je v tretej hlave piatej časti Trestného poriadku osobitne upravená, Trestný poriadok však všeobecne odvolanie súhlasu s odovzdaním nepovažuje za prekážku uznania cudzieho rozhodnutia), pričom analogicky aj s poukazom na § 7 ods. 1 zákona č. 549/2011 Z. z. nie je možné s takýmto formálnym aktom odsúdeného spájať účinky obnovenia uplatnenia zásady špeciality podľa § 21 zákona č. 549/2011 Z. z.“
 
 ### § 8 — Odovzdanie výkonu rozhodnutia
@@ -282,7 +340,7 @@ Odsek 4 upravuje preklady. Súd zabezpečí preklad osvedčenia do jazyka podľa
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Urto/1/2014](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf) — 30. 1. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-1-2014.md)
+- *NS SR* [5Urto/1/2014](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf) — 30. 1. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urto-1-2014.md)
   > „Zmyslom zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, je urýchliť výkon trestných sankcií v rámci štátov Európskej únie … Zároveň jeho cieľom je aj uľahčiť sociálnu nápravu odsúdeného. Na ten účel má slúžiť osvedčenie podľa článku 4 rámcového rozhodnutia Rady 2008/909/SVV z 27. novembra 2008, na ktoré poukazuje § 8 ods. 1 zák. č. 549/2011 Z. z., ktoré tvorí prílohu tohto zákona. Je rovnaké vo všetkých štátoch viazaných uvedeným rámcovým rozhodnutím Rady Európskej únie a za jeho riadne vyplnenie je zodpovedný orgán štátu pôvodu, ktorý odsudzujúce rozhodnutie vydal.“
 
 ### § 9 — Späťvzatie osvedčenia
