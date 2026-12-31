@@ -6,7 +6,7 @@
 | Spisová značka | 1Urto/1/2021 |
 | ECLI | ECLI:SK:NSSR:2021:8020200656.2 |
 | Dátum rozhodnutia | 14. 4. 2021 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/109/503400.5dd61f.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20200101.html#paragraf-13) |
 

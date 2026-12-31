@@ -6,7 +6,7 @@
 | Spisová značka | 5Urto/1/2014 |
 | ECLI | ECLI:SK:NSSR:2014:4013000045.1 |
 | Dátum rozhodnutia | 30. 1. 2014 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/b9d/629144.7fc8b0.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-8) |
 

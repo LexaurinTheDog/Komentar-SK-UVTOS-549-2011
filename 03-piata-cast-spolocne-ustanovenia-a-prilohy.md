@@ -22,7 +22,7 @@ Príklad: Krajský súd dostane elektronicky rozhodnutie s osvedčením, na ktor
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Urto/4/2019](https://www.nsud.sk/data/att/ec5/521000.b422d7.pdf) — 9. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-4-2019.md)
+- *NS SR* [5Urto/4/2019](https://www.nsud.sk/data/att/ec5/521000.b422d7.pdf) — 9. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urto-4-2019.md)
   > „K námietke, podľa ktorej súdy o podanej žiadosti nemohli konať, lebo v rozpore s § 518 ods. 1 Tr. por. nebola podaná prostredníctvom MS SR, súd upozorňuje, že v prejednávanej veci nejde o konanie podľa 5. časti III. hlavy Trestného poriadku, ale o konanie podľa zákona č. 549/2011 Z. z.; v tomto konaní podľa § 12 ods. 3 v spojení s § 22 zákona č. 549/2011 Z. z. prebieha komunikácia medzi justičnými orgánmi priamo“
 
 ### § 23 — Preklady
@@ -149,6 +149,22 @@ Ustanovenie upravuje subsidiárne použitie Trestného poriadku. Ak zákon neust
   >
   > „Z povahy veci vyplýva, že ide najmä o tie ustanovenia Trestného poriadku, ktoré obsahovo vo všeobecnosti upravujú konanie o uznaní a výkone cudzieho rozhodnutia, a teda konanie podľa prvého dielu tretej hlavy piatej časti Trestného poriadku - uznanie a výkon cudzieho rozhodnutia - § 515 - 521 Trestného poriadku a samozrejme i ustanovenia o rozsudku (§ 163 a nasl. Trestného poriadku a pod.). Označené konanie je konaním lex specialis ku konaniu podľa šiestej hlavy tretej časti Trestného poriadku - odvolanie a konanie o ňom, ktoré ako podporné subsidiárne dopĺňa konanie špeciálne.“
 
+**Poradie použitia pravidiel o odvolaní.** Pri vypĺňaní medzier osobitného zákona Najvyšší súd vychádzal predovšetkým z ustanovení Trestného poriadku o uznaní a výkone cudzieho rozhodnutia. Všeobecnú úpravu odvolania použil ako podpornú. Z osobitného postupu podľa § 518 ods. 4 Trestného poriadku vyvodil, že po zrušení rozsudku musí sám rozhodnúť o uznaní.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
+**Postup pri rozhodovaní o zvyšku uznaného trestu.** Krajský súd po uznaní rakúskeho rozsudku rozhodoval o osvedčení podmienečne prepusteného. Najvyšší súd pri kontrole verejného zasadnutia použil § 416 a pravidlá účasti podľa § 292 a § 293 Trestného poriadku. Pre porušenie týchto pravidiel uznesenie zrušil a vec vrátil na nové konanie.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [3Urtos/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134298), ECLI:SK:NSSR:2018:9018200101.1.*
+
+**Rozsah podporného použitia Trestného poriadku.** Pri určení stupňa stráženia najvyšší súd odlíšil procesný odkaz v § 29 od kritérií zaradenia podľa § 48 Trestného zákona. Súd mal porovnať podmienky výkonu v štáte pôvodu so slovenskými stupňami stráženia. Z § 48 mal prevziať označenie najbližšieho stupňa bez toho, aby nanovo uplatnil podmienky zaradenia pri ukladaní domáceho trestu.
+
+*NS SR, uznesenie zo dňa 19. 11. 2020, [4Urto/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123308), ECLI:SK:NSSR:2020:4020200130.1.*
+
+**Ako sa dopĺňajú oba predpisy.** Pri rozhodovaní o uznaní českého trestného rozkazu v spojení s neskorším uznesením súd vychádzal z osobitnej úpravy zlučiteľnosti sankcie v § 17. Na pokračovanie vo výkone trestu bez premeny použil § 517 ods. 2 Trestného poriadku. Rovnaký vzťah predpisov vidno pri odvolaní. Oprávnenie odsúdeného vyvodil z § 15 ods. 5 osobitného zákona a o nedôvodnom odvolaní rozhodol podľa § 518 ods. 4 Trestného poriadku.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
+
 ### § 30
 
 **Znenie predpisu:**
@@ -167,7 +183,7 @@ Prechodné ustanovenie k pôvodnému zneniu zákona určuje, že ak štát pôvo
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
+- *NS SR* [5Urto/11/2016](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) — 22. 12. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urto-11-2016.md)
   > „Čo sa týka tretieho okruhu odvolacích dôvodov, v súlade s § 31 zákona č. 549/2011 Z. z. o uznávaní a výkone rozhodnutí, ktorými sa ukladá trestná sankcia spojená s odňatím slobody v Európskej únii, tu nie je dôležitá okolnosť, kedy bol vydaný napadnutý rozsudok, ale kedy štát pôvodu požiadal o výkon rozhodnutia, čo bolo už za účinnosti predmetného zákona.“
 
 ### § 32 — Prechodné ustanovenie k úpravám účinným od 1. januára 2020

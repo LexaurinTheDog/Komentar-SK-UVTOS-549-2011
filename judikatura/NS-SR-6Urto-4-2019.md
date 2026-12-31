@@ -6,7 +6,7 @@
 | Spisová značka | 6Urto/4/2019 |
 | ECLI | ECLI:SK:NSSR:2019:2018014411.2 |
 | Dátum rozhodnutia | 8. 4. 2019 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/f4a/639729.052bed.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-12) |
 

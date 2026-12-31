@@ -6,7 +6,7 @@
 | Spisová značka | 5Urto/11/2016 |
 | ECLI | ECLI:SK:NSSR:2016:5016000047.1 |
 | Dátum rozhodnutia | 22. 12. 2016 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/3f4/687051.46ae17.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2011/549/20121201.html#paragraf-7) |
 
